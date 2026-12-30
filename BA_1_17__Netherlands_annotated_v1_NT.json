@@ -1,0 +1,2423 @@
+{
+  "version": "v2",
+  "meta": {
+    "title": "BA.1.17 Netherlands — nucleotide substitutions",
+    "updated": "2026-12-30",
+    "display_defaults": {
+      "layout": "rect",
+      "distance_measure": "div",
+      "branch_label": "aa",
+      "sidebar": "closed",
+      "color_by": "curated_lineage",
+      "tip_label": "sample_label"
+    },
+    "genome_annotations": {
+      "nuc": {
+        "end": 29903,
+        "start": 1,
+        "strand": "+",
+        "type": "##sequence-region pragma",
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff"
+      },
+      "E": {
+        "end": 26472,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 26245,
+        "strand": "+",
+        "type": "gene"
+      },
+      "M": {
+        "end": 27191,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 26523,
+        "strand": "+",
+        "type": "gene"
+      },
+      "N": {
+        "end": 29533,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 28274,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF1a": {
+        "end": 13483,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 266,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF1ab": {
+        "end": 21555,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 13468,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF3a": {
+        "end": 26220,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 25393,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF3c": {
+        "end": 25582,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 25457,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF6": {
+        "end": 27387,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27202,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF7a": {
+        "end": 27759,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27394,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF7b": {
+        "end": 27887,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27756,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF8": {
+        "end": 28259,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27894,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF9b": {
+        "end": 28577,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 28284,
+        "strand": "+",
+        "type": "gene"
+      },
+      "S": {
+        "end": 25384,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 21563,
+        "strand": "+",
+        "type": "gene"
+      }
+    },
+    "colorings": [
+      {
+        "key": "gt",
+        "title": "Genotype",
+        "type": "categorical"
+      },
+      {
+        "key": "Nextclade_pango",
+        "title": "Pango lineage",
+        "type": "categorical"
+      },
+      {
+        "key": "descendant_pango",
+        "title": "Pango lineages among descendant tips",
+        "type": "categorical",
+        "scale": [
+          [
+            "B",
+            "#0072B2"
+          ],
+          [
+            "B.1",
+            "#D55E00"
+          ],
+          [
+            "B.1.1",
+            "#009E73"
+          ],
+          [
+            "BA.1.17",
+            "#007F86"
+          ],
+          [
+            "Multiple lineages",
+            "#7845A5"
+          ]
+        ]
+      },
+      {
+        "key": "curated_lineage",
+        "title": "Pango lineage (curated)",
+        "type": "categorical",
+        "scale": [
+          [
+            "B",
+            "#0072B2"
+          ],
+          [
+            "B.1",
+            "#D55E00"
+          ],
+          [
+            "B.1.1",
+            "#009E73"
+          ],
+          [
+            "B.1.1.529",
+            "#7845A5"
+          ],
+          [
+            "BA.1.17",
+            "#007F86"
+          ]
+        ]
+      }
+    ],
+    "filters": [
+      "Nextclade_pango"
+    ],
+    "panels": [
+      "tree",
+      "entropy"
+    ],
+    "description": "Branch lengths count nucleotide substitutions. Gaps are shown in mutation labels and excluded from distances.\n\nThe tree includes all 26 samples and four lineage references in BA_1_17__Netherlands_aligned.fasta. Both April 8, 2022 tips include accession IDs to distinguish them. Every tip retains its full FASTA header as its name.\n\nIQ-TREE 3 inferred the maximum-likelihood topology under GTR, rooted on B. UShER mapped nucleotide substitutions. Equally parsimonious changes were placed closer to the tips when possible. Internal branches with no changes were collapsed. Overlapping deletions were treated as alternative gap placements in a single interval.\n\nNextclade assigned all 26 samples to BA.1.17. The reference tips and corresponding ancestral branches use the lineage names supplied in the FASTA. Nextclade assignments remain available separately. Terminal gaps and ambiguous bases were treated as missing. The annotations reflect the supplied alignment and exclude insertions absent from it."
+  },
+  "tree": {
+    "name": "NODE_0000000",
+    "node_attrs": {
+      "div": 0,
+      "descendant_pango": {
+        "value": "Multiple lineages"
+      },
+      "curated_lineage": {
+        "value": "B"
+      }
+    },
+    "branch_attrs": {
+      "mutations": {}
+    },
+    "children": [
+      {
+        "name": "B",
+        "node_attrs": {
+          "div": 0,
+          "Nextclade_pango": {
+            "value": "B"
+          },
+          "sample_label": {
+            "value": "B"
+          },
+          "descendant_pango": {
+            "value": "B"
+          },
+          "curated_lineage": {
+            "value": "B"
+          },
+          "Nucleotide substitutions on branch": {
+            "value": 0
+          }
+        },
+        "branch_attrs": {
+          "mutations": {}
+        }
+      },
+      {
+        "name": "NODE_0000001",
+        "node_attrs": {
+          "div": 4,
+          "descendant_pango": {
+            "value": "Multiple lineages"
+          },
+          "curated_lineage": {
+            "value": "B.1"
+          },
+          "Nucleotide substitutions on branch": {
+            "value": 4
+          }
+        },
+        "branch_attrs": {
+          "mutations": {
+            "nuc": [
+              "C241T",
+              "C3037T",
+              "C14408T",
+              "A23403G"
+            ],
+            "ORF1ab": [
+              "P314L"
+            ],
+            "S": [
+              "D614G"
+            ]
+          },
+          "labels": {
+            "aa": "ORF1ab: P314L; S: D614G",
+            "nt": "C241T, C3037T, C14408T, A23403G"
+          }
+        },
+        "children": [
+          {
+            "name": "B.1",
+            "node_attrs": {
+              "div": 4,
+              "Nextclade_pango": {
+                "value": "B.1"
+              },
+              "sample_label": {
+                "value": "B.1"
+              },
+              "descendant_pango": {
+                "value": "B.1"
+              },
+              "curated_lineage": {
+                "value": "B.1"
+              },
+              "Nucleotide substitutions on branch": {
+                "value": 0
+              }
+            },
+            "branch_attrs": {
+              "mutations": {}
+            }
+          },
+          {
+            "name": "NODE_0000002",
+            "node_attrs": {
+              "div": 7,
+              "descendant_pango": {
+                "value": "Multiple lineages"
+              },
+              "curated_lineage": {
+                "value": "B.1.1"
+              },
+              "Nucleotide substitutions on branch": {
+                "value": 3
+              }
+            },
+            "branch_attrs": {
+              "mutations": {
+                "nuc": [
+                  "G28881A",
+                  "G28882A",
+                  "G28883C"
+                ],
+                "N": [
+                  "R203K",
+                  "G204R"
+                ]
+              },
+              "labels": {
+                "aa": "N: R203K, G204R",
+                "nt": "G28881A, G28882A, G28883C"
+              }
+            },
+            "children": [
+              {
+                "name": "B.1.1",
+                "node_attrs": {
+                  "div": 7,
+                  "Nextclade_pango": {
+                    "value": "B.1.1"
+                  },
+                  "sample_label": {
+                    "value": "B.1.1"
+                  },
+                  "descendant_pango": {
+                    "value": "B.1.1"
+                  },
+                  "curated_lineage": {
+                    "value": "B.1.1"
+                  },
+                  "Nucleotide substitutions on branch": {
+                    "value": 0
+                  }
+                },
+                "branch_attrs": {
+                  "mutations": {}
+                }
+              },
+              {
+                "name": "NODE_0000003",
+                "node_attrs": {
+                  "div": 20,
+                  "descendant_pango": {
+                    "value": "Multiple lineages"
+                  },
+                  "curated_lineage": {
+                    "value": "B.1.1.529"
+                  },
+                  "Nucleotide substitutions on branch": {
+                    "value": 13
+                  }
+                },
+                "branch_attrs": {
+                  "mutations": {
+                    "nuc": [
+                      "C10029T",
+                      "C10449A",
+                      "G22578A",
+                      "C22674T",
+                      "T22679C",
+                      "C22686T",
+                      "G23948T",
+                      "A24424T",
+                      "T24469A",
+                      "A27259C",
+                      "C27807T",
+                      "A28271T",
+                      "C28311T"
+                    ],
+                    "N": [
+                      "P13L"
+                    ],
+                    "ORF1a": [
+                      "T3255I",
+                      "P3395H"
+                    ],
+                    "ORF9b": [
+                      "P10S"
+                    ],
+                    "S": [
+                      "G339D",
+                      "S371F",
+                      "S373P",
+                      "S375F",
+                      "D796Y",
+                      "Q954H",
+                      "N969K"
+                    ]
+                  },
+                  "labels": {
+                    "aa": "N: P13L; ORF1a: T3255I, P3395H; ORF9b: P10S; S: G339D, S371F, S373P, S375F, D796Y, Q954H, N969K",
+                    "nt": "C10029T, C10449A, G22578A, C22674T, T22679C, C22686T, G23948T, A24424T, T24469A, A27259C, C27807T, A28271T, C28311T"
+                  }
+                },
+                "children": [
+                  {
+                    "name": "B.1.1.529",
+                    "node_attrs": {
+                      "div": 20,
+                      "Nextclade_pango": {
+                        "value": "B.1.1"
+                      },
+                      "sample_label": {
+                        "value": "B.1.1.529"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1.1"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.1.529"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 0
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {}
+                    }
+                  },
+                  {
+                    "name": "NODE_0000004",
+                    "node_attrs": {
+                      "div": 59,
+                      "descendant_pango": {
+                        "value": "BA.1.17"
+                      },
+                      "curated_lineage": {
+                        "value": "BA.1.17"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 39
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "A2832G",
+                          "C4320T",
+                          "T5386G",
+                          "C5672T",
+                          "G5924A",
+                          "G6513-",
+                          "T6514-",
+                          "T6515-",
+                          "T7984C",
+                          "G8393A",
+                          "T11285-",
+                          "T11286-",
+                          "G11287-",
+                          "T11288-",
+                          "C11289-",
+                          "T11290-",
+                          "G11291-",
+                          "G11292-",
+                          "T11293-",
+                          "A11537G",
+                          "T13195C",
+                          "C15240T",
+                          "A18163G",
+                          "C21762T",
+                          "T21765-",
+                          "A21766-",
+                          "C21767-",
+                          "A21768-",
+                          "T21769-",
+                          "G21770-",
+                          "C21846T",
+                          "G21987-",
+                          "T21988-",
+                          "G21989-",
+                          "T21990-",
+                          "T21991-",
+                          "T21992-",
+                          "A21993-",
+                          "T21994-",
+                          "T21995-",
+                          "A22194-",
+                          "T22195-",
+                          "T22196-",
+                          "G22813T",
+                          "T22882G",
+                          "G22898A",
+                          "G22992A",
+                          "C22995A",
+                          "A23013C",
+                          "A23040G",
+                          "G23048A",
+                          "A23055G",
+                          "A23063T",
+                          "T23075C",
+                          "C23202A",
+                          "C23525T",
+                          "T23599G",
+                          "C23604A",
+                          "C23854A",
+                          "C24130A",
+                          "C24503T",
+                          "C25000T",
+                          "C25584T",
+                          "C26270T",
+                          "A26530G",
+                          "C26577G",
+                          "G26709A",
+                          "T27384C",
+                          "C27855T",
+                          "G28362-",
+                          "A28363-",
+                          "G28364-",
+                          "A28365-",
+                          "A28366-",
+                          "C28367-",
+                          "G28368-",
+                          "C28369-",
+                          "A28370-"
+                        ],
+                        "E": [
+                          "T9I"
+                        ],
+                        "M": [
+                          "D3G",
+                          "Q19E",
+                          "A63T"
+                        ],
+                        "N": [
+                          "E31-",
+                          "R32-",
+                          "S33-"
+                        ],
+                        "ORF1a": [
+                          "K856R",
+                          "A1352V",
+                          "P1803S",
+                          "V1887I",
+                          "S2083-",
+                          "L2084I",
+                          "A2710T",
+                          "L3674-",
+                          "S3675-",
+                          "G3676-",
+                          "I3758V"
+                        ],
+                        "ORF1ab": [
+                          "I1566V"
+                        ],
+                        "ORF9b": [
+                          "E27-",
+                          "N28-",
+                          "A29-"
+                        ],
+                        "S": [
+                          "A67V",
+                          "H69-",
+                          "V70-",
+                          "T95I",
+                          "G142-",
+                          "V143-",
+                          "Y144-",
+                          "Y145D",
+                          "N211-",
+                          "L212I",
+                          "K417N",
+                          "N440K",
+                          "G446S",
+                          "S477N",
+                          "T478K",
+                          "E484A",
+                          "Q493R",
+                          "G496S",
+                          "Q498R",
+                          "N501Y",
+                          "Y505H",
+                          "T547K",
+                          "H655Y",
+                          "N679K",
+                          "P681H",
+                          "N764K",
+                          "N856K",
+                          "L981F"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "E: T9I; M: D3G, Q19E, A63T; N: E31-, R32-, S33-; ORF1a: K856R, A1352V, P1803S, V1887I, S2083-, L2084I, A2710T, L3674-, S3675-, G3676-, I3758V; ORF1ab: I1566V; ORF9b: E27-, N28-, A29-; S: A67V, H69-, V70-, T95I, G142-, V143-, Y144-, Y145D, N211-, L212I, K417N, N440K, G446S, S477N, T478K, E484A, Q493R, G496S, Q498R, N501Y, Y505H, T547K, H655Y, N679K, P681H, N764K, N856K, L981F",
+                        "nt": "A2832G, C4320T, T5386G, C5672T, G5924A, G6513-, T6514-, T6515-, T7984C, G8393A, T11285-, T11286-, G11287-, T11288-, C11289-, T11290-, G11291-, G11292-, T11293-, A11537G, T13195C, C15240T, A18163G, C21762T, T21765-, A21766-, C21767-, A21768-, T21769-, G21770-, C21846T, G21987-, T21988-, G21989-, T21990-, T21991-, T21992-, A21993-, T21994-, T21995-, A22194-, T22195-, T22196-, G22813T, T22882G, G22898A, G22992A, C22995A, A23013C, A23040G, G23048A, A23055G, A23063T, T23075C, C23202A, C23525T, T23599G, C23604A, C23854A, C24130A, C24503T, C25000T, C25584T, C26270T, A26530G, C26577G, G26709A, T27384C, C27855T, G28362-, A28363-, G28364-, A28365-, A28366-, C28367-, G28368-, C28369-, A28370-"
+                      }
+                    },
+                    "children": [
+                      {
+                        "name": "hCoV-19/Netherlands/NH-AUMC-006604/2022|EPI_ISL_14115166|2022-02-28",
+                        "node_attrs": {
+                          "div": 63,
+                          "Nextclade_pango": {
+                            "value": "BA.1.17"
+                          },
+                          "sample_label": {
+                            "value": "2022-02-28"
+                          },
+                          "Accession": {
+                            "value": "EPI_ISL_14115166"
+                          },
+                          "Collection date": {
+                            "value": "2022-02-28"
+                          },
+                          "descendant_pango": {
+                            "value": "BA.1.17"
+                          },
+                          "curated_lineage": {
+                            "value": "BA.1.17"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 4
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "C5178T",
+                              "A22581T",
+                              "G27382C",
+                              "A27383T"
+                            ],
+                            "ORF1a": [
+                              "T1638I"
+                            ],
+                            "ORF6": [
+                              "D61L"
+                            ],
+                            "S": [
+                              "E340V"
+                            ]
+                          },
+                          "labels": {
+                            "aa": "ORF1a: T1638I; ORF6: D61L; S: E340V",
+                            "nt": "C5178T, A22581T, G27382C, A27383T"
+                          }
+                        }
+                      },
+                      {
+                        "name": "NODE_0000005",
+                        "node_attrs": {
+                          "div": 60,
+                          "descendant_pango": {
+                            "value": "BA.1.17"
+                          },
+                          "curated_lineage": {
+                            "value": "BA.1.17"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 1
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "T22673C"
+                            ],
+                            "S": [
+                              "F371L"
+                            ]
+                          },
+                          "labels": {
+                            "aa": "S: F371L",
+                            "nt": "T22673C"
+                          }
+                        },
+                        "children": [
+                          {
+                            "name": "hCoV-19/Netherlands/NH-AUMC-009635/2022|EPI_ISL_14115194|2022-02-07",
+                            "node_attrs": {
+                              "div": 60,
+                              "Nextclade_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "sample_label": {
+                                "value": "2022-02-07"
+                              },
+                              "Accession": {
+                                "value": "EPI_ISL_14115194"
+                              },
+                              "Collection date": {
+                                "value": "2022-02-07"
+                              },
+                              "descendant_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "curated_lineage": {
+                                "value": "BA.1.17"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 0
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {}
+                            }
+                          },
+                          {
+                            "name": "hCoV-19/Netherlands/NH-AUMC-006819/2022|EPI_ISL_14115169|2022-02-14",
+                            "node_attrs": {
+                              "div": 60,
+                              "Nextclade_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "sample_label": {
+                                "value": "2022-02-14"
+                              },
+                              "Accession": {
+                                "value": "EPI_ISL_14115169"
+                              },
+                              "Collection date": {
+                                "value": "2022-02-14"
+                              },
+                              "descendant_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "curated_lineage": {
+                                "value": "BA.1.17"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 0
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {}
+                            }
+                          },
+                          {
+                            "name": "hCoV-19/Netherlands/NH-AUMC-003633/2022|EPI_ISL_10564135|2022-02-18",
+                            "node_attrs": {
+                              "div": 61,
+                              "Nextclade_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "sample_label": {
+                                "value": "2022-02-18"
+                              },
+                              "Accession": {
+                                "value": "EPI_ISL_10564135"
+                              },
+                              "Collection date": {
+                                "value": "2022-02-18"
+                              },
+                              "descendant_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "curated_lineage": {
+                                "value": "BA.1.17"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 1
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "C21T"
+                                ]
+                              },
+                              "labels": {
+                                "nt": "C21T"
+                              }
+                            }
+                          },
+                          {
+                            "name": "hCoV-19/Netherlands/NH-AUMC-009693/2022|EPI_ISL_14115202|2022-03-01",
+                            "node_attrs": {
+                              "div": 60,
+                              "Nextclade_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "sample_label": {
+                                "value": "2022-03-01"
+                              },
+                              "Accession": {
+                                "value": "EPI_ISL_14115202"
+                              },
+                              "Collection date": {
+                                "value": "2022-03-01"
+                              },
+                              "descendant_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "curated_lineage": {
+                                "value": "BA.1.17"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 0
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {}
+                            }
+                          },
+                          {
+                            "name": "NODE_0000006",
+                            "node_attrs": {
+                              "div": 61,
+                              "descendant_pango": {
+                                "value": "BA.1.17"
+                              },
+                              "curated_lineage": {
+                                "value": "BA.1.17"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 1
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "G22580A"
+                                ],
+                                "S": [
+                                  "E340K"
+                                ]
+                              },
+                              "labels": {
+                                "aa": "S: E340K",
+                                "nt": "G22580A"
+                              }
+                            },
+                            "children": [
+                              {
+                                "name": "hCoV-19/Netherlands/NH-AUMC-014228/2022|EPI_ISL_14115208|2022-03-31",
+                                "node_attrs": {
+                                  "div": 62,
+                                  "Nextclade_pango": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "sample_label": {
+                                    "value": "2022-03-31"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_14115208"
+                                  },
+                                  "Collection date": {
+                                    "value": "2022-03-31"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 1
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "C5178A"
+                                    ],
+                                    "ORF1a": [
+                                      "T1638N"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "ORF1a: T1638N",
+                                    "nt": "C5178A"
+                                  }
+                                }
+                              },
+                              {
+                                "name": "NODE_0000007",
+                                "node_attrs": {
+                                  "div": 63,
+                                  "descendant_pango": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 2
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "G521T",
+                                      "C5178T"
+                                    ],
+                                    "ORF1a": [
+                                      "V86F",
+                                      "T1638I"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "ORF1a: V86F, T1638I",
+                                    "nt": "G521T, C5178T"
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "name": "hCoV-19/Netherlands/NH-AUMC-016648/2022|EPI_ISL_19131410|2022-04-06",
+                                    "node_attrs": {
+                                      "div": 63,
+                                      "Nextclade_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "sample_label": {
+                                        "value": "2022-04-06"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_19131410"
+                                      },
+                                      "Collection date": {
+                                        "value": "2022-04-06"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 0
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {}
+                                    }
+                                  },
+                                  {
+                                    "name": "hCoV-19/Netherlands/NH-AUMC-025902/2022|EPI_ISL_19131413|2022-05-06",
+                                    "node_attrs": {
+                                      "div": 63,
+                                      "Nextclade_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "sample_label": {
+                                        "value": "2022-05-06"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_19131413"
+                                      },
+                                      "Collection date": {
+                                        "value": "2022-05-06"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 0
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {}
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "name": "NODE_0000008",
+                                "node_attrs": {
+                                  "div": 65,
+                                  "descendant_pango": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 4
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "C5184T",
+                                      "C20436T",
+                                      "C22673T",
+                                      "A24494G"
+                                    ],
+                                    "ORF1a": [
+                                      "P1640L"
+                                    ],
+                                    "S": [
+                                      "L371F",
+                                      "N978D"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "ORF1a: P1640L; S: L371F, N978D",
+                                    "nt": "C5184T, C20436T, C22673T, A24494G"
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "name": "hCoV-19/Netherlands/NH-AUMC-016712/2022|EPI_ISL_19131411|2022-04-08",
+                                    "node_attrs": {
+                                      "div": 65,
+                                      "Nextclade_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "sample_label": {
+                                        "value": "2022-04-08 · EPI_ISL_19131411"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_19131411"
+                                      },
+                                      "Collection date": {
+                                        "value": "2022-04-08"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 0
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {}
+                                    }
+                                  },
+                                  {
+                                    "name": "hCoV-19/Netherlands/NH-AUMC-025903/2022|EPI_ISL_19131412|2022-04-08",
+                                    "node_attrs": {
+                                      "div": 65,
+                                      "Nextclade_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "sample_label": {
+                                        "value": "2022-04-08 · EPI_ISL_19131412"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_19131412"
+                                      },
+                                      "Collection date": {
+                                        "value": "2022-04-08"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 0
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {}
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "name": "NODE_0000009",
+                                "node_attrs": {
+                                  "div": 63,
+                                  "descendant_pango": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "BA.1.17"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 2
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "A570T",
+                                      "C28550A"
+                                    ],
+                                    "ORF1a": [
+                                      "E102V"
+                                    ],
+                                    "ORF9b": [
+                                      "D89E"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "ORF1a: E102V; ORF9b: D89E",
+                                    "nt": "A570T, C28550A"
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "name": "hCoV-19/Netherlands/NH-AUMC-024640/2022|EPI_ISL_13884353|2022-07-03",
+                                    "node_attrs": {
+                                      "div": 80,
+                                      "Nextclade_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "sample_label": {
+                                        "value": "2022-07-03"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_13884353"
+                                      },
+                                      "Collection date": {
+                                        "value": "2022-07-03"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 17
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "G2867T",
+                                          "G5180A",
+                                          "T5600C",
+                                          "A5648C",
+                                          "C12525T",
+                                          "C12624T",
+                                          "A12759G",
+                                          "T17559C",
+                                          "A19416T",
+                                          "C21077T",
+                                          "T22686C",
+                                          "G22770A",
+                                          "G24368C",
+                                          "G24603C",
+                                          "C24771T",
+                                          "G25555A",
+                                          "C25916T"
+                                        ],
+                                        "ORF1a": [
+                                          "V868L",
+                                          "D1639N",
+                                          "F1779L",
+                                          "K1795Q",
+                                          "T4087I",
+                                          "P4120L",
+                                          "D4165G"
+                                        ],
+                                        "ORF1ab": [
+                                          "T2537I"
+                                        ],
+                                        "ORF3a": [
+                                          "V55I",
+                                          "T175I"
+                                        ],
+                                        "S": [
+                                          "F375S",
+                                          "R403K",
+                                          "D936H",
+                                          "R1014T",
+                                          "A1070V"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "aa": "ORF1a: V868L, D1639N, F1779L, K1795Q, T4087I, P4120L, D4165G; ORF1ab: T2537I; ORF3a: V55I, T175I; S: F375S, R403K, D936H, R1014T, A1070V",
+                                        "nt": "G2867T, G5180A, T5600C, A5648C, C12525T, C12624T, A12759G, T17559C, A19416T, C21077T, T22686C, G22770A, G24368C, G24603C, C24771T, G25555A, C25916T"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "name": "NODE_0000010",
+                                    "node_attrs": {
+                                      "div": 91,
+                                      "descendant_pango": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "BA.1.17"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 28
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "A4233C",
+                                          "C5178T",
+                                          "T6934C",
+                                          "T12520A",
+                                          "G12614A",
+                                          "C12756A",
+                                          "T12955C",
+                                          "C16329T",
+                                          "G16843T",
+                                          "G18163T",
+                                          "G21985-",
+                                          "G21986-",
+                                          "-21994T",
+                                          "-21995G",
+                                          "A22010-",
+                                          "A22011-",
+                                          "A22012-",
+                                          "A22013-",
+                                          "G22014-",
+                                          "T22015-",
+                                          "T22016-",
+                                          "G22017-",
+                                          "G22018-",
+                                          "A22019-",
+                                          "T22020-",
+                                          "G22021-",
+                                          "G22022-",
+                                          "A22023-",
+                                          "A22024-",
+                                          "A22025-",
+                                          "G22026-",
+                                          "T22027-",
+                                          "G22028-",
+                                          "A22029-",
+                                          "G22030-",
+                                          "T22031-",
+                                          "T22032-",
+                                          "C22033-",
+                                          "G22035C",
+                                          "T22579C",
+                                          "G22599A",
+                                          "C22664A",
+                                          "G22820A",
+                                          "A22881G",
+                                          "A22910G",
+                                          "C22916A",
+                                          "G23040A",
+                                          "C23423T",
+                                          "G24368T",
+                                          "G24434T",
+                                          "A24538C",
+                                          "T25430-",
+                                          "A25431-",
+                                          "A25432-",
+                                          "C25433-",
+                                          "T25434-",
+                                          "T25435-",
+                                          "C25517T",
+                                          "C25904T",
+                                          "G26959A",
+                                          "A28338T",
+                                          "C28887A"
+                                        ],
+                                        "M": [
+                                          "R146H"
+                                        ],
+                                        "N": [
+                                          "D22V",
+                                          "T205N"
+                                        ],
+                                        "ORF1a": [
+                                          "D1323A",
+                                          "T1638I",
+                                          "D4085E",
+                                          "D4117N",
+                                          "T4164N"
+                                        ],
+                                        "ORF1ab": [
+                                          "G1126C",
+                                          "V1566L"
+                                        ],
+                                        "ORF3a": [
+                                          "T14-",
+                                          "L15-",
+                                          "P42L",
+                                          "S171L"
+                                        ],
+                                        "ORF3c": [
+                                          "L21F"
+                                        ],
+                                        "ORF9b": [
+                                          "I19F"
+                                        ],
+                                        "S": [
+                                          "L141-",
+                                          "-144F",
+                                          "K150-",
+                                          "S151-",
+                                          "W152-",
+                                          "M153-",
+                                          "E154-",
+                                          "S155-",
+                                          "E156-",
+                                          "F157-",
+                                          "R158T",
+                                          "R346K",
+                                          "L368I",
+                                          "D420N",
+                                          "K440R",
+                                          "N450D",
+                                          "L452M",
+                                          "R493Q",
+                                          "P621S",
+                                          "D936Y",
+                                          "A958S",
+                                          "Q992H"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "aa": "M: R146H; N: D22V, T205N; ORF1a: D1323A, T1638I, D4085E, D4117N, T4164N; ORF1ab: G1126C, V1566L; ORF3a: T14-, L15-, P42L, S171L; ORF9b: I19F; S: L141-, -144F, K150-, S151-, W152-, M153-, E154-, S155-, E156-, F157-, R158T, R346K, L368I, D420N, K440R, N450D, L452M, R493Q, P621S, D936Y, A958S, Q992H",
+                                        "nt": "A4233C, C5178T, T6934C, T12520A, G12614A, C12756A, T12955C, C16329T, G16843T, G18163T, G21985-, G21986-, -21994T, -21995G, A22010-, A22011-, A22012-, A22013-, G22014-, T22015-, T22016-, G22017-, G22018-, A22019-, T22020-, G22021-, G22022-, A22023-, A22024-, A22025-, G22026-, T22027-, G22028-, A22029-, G22030-, T22031-, T22032-, C22033-, G22035C, T22579C, G22599A, C22664A, G22820A, A22881G, A22910G, C22916A, G23040A, C23423T, G24368T, G24434T, A24538C, T25430-, A25431-, A25432-, C25433-, T25434-, T25435-, C25517T, C25904T, G26959A, A28338T, C28887A"
+                                      }
+                                    },
+                                    "children": [
+                                      {
+                                        "name": "NODE_0000011",
+                                        "node_attrs": {
+                                          "div": 102,
+                                          "descendant_pango": {
+                                            "value": "BA.1.17"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "BA.1.17"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 11
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {
+                                            "nuc": [
+                                              "C13436T",
+                                              "C15714T",
+                                              "C20480T",
+                                              "T21657C",
+                                              "C22414T",
+                                              "C23061A",
+                                              "G23282C",
+                                              "A24942C",
+                                              "A26021C",
+                                              "C26022T",
+                                              "A29334G"
+                                            ],
+                                            "N": [
+                                              "N354S"
+                                            ],
+                                            "ORF1a": [
+                                              "L4391F"
+                                            ],
+                                            "ORF1ab": [
+                                              "S2338L"
+                                            ],
+                                            "ORF3a": [
+                                              "D210A"
+                                            ],
+                                            "S": [
+                                              "F32S",
+                                              "T500N",
+                                              "D574H",
+                                              "D1127A"
+                                            ]
+                                          },
+                                          "labels": {
+                                            "aa": "N: N354S; ORF1a: L4391F; ORF1ab: S2338L; ORF3a: D210A; S: F32S, T500N, D574H, D1127A",
+                                            "nt": "C13436T, C15714T, C20480T, T21657C, C22414T, C23061A, G23282C, A24942C, A26021C, C26022T, A29334G"
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "name": "hCoV-19/Netherlands/NH-AUMC-001169/2023|EPI_ISL_17481180|2023-04-06",
+                                            "node_attrs": {
+                                              "div": 104,
+                                              "Nextclade_pango": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "sample_label": {
+                                                "value": "2023-04-06"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_17481180"
+                                              },
+                                              "Collection date": {
+                                                "value": "2023-04-06"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 2
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "T22662C",
+                                                  "A22898G"
+                                                ],
+                                                "S": [
+                                                  "V367A",
+                                                  "S446G"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "S: V367A, S446G",
+                                                "nt": "T22662C, A22898G"
+                                              }
+                                            }
+                                          },
+                                          {
+                                            "name": "NODE_0000012",
+                                            "node_attrs": {
+                                              "div": 107,
+                                              "descendant_pango": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 5
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "G22785C",
+                                                  "T22917A",
+                                                  "A22920T",
+                                                  "T23781C",
+                                                  "A23933G"
+                                                ],
+                                                "S": [
+                                                  "R408T",
+                                                  "M452K",
+                                                  "Y453F",
+                                                  "M740T",
+                                                  "T791A"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "S: R408T, M452K, Y453F, M740T, T791A",
+                                                "nt": "G22785C, T22917A, A22920T, T23781C, A23933G"
+                                              }
+                                            },
+                                            "children": [
+                                              {
+                                                "name": "hCoV-19/Netherlands/NH-AUMC-001331/2023|EPI_ISL_18115956|2023-07-31",
+                                                "node_attrs": {
+                                                  "div": 113,
+                                                  "Nextclade_pango": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "sample_label": {
+                                                    "value": "2023-07-31"
+                                                  },
+                                                  "Accession": {
+                                                    "value": "EPI_ISL_18115956"
+                                                  },
+                                                  "Collection date": {
+                                                    "value": "2023-07-31"
+                                                  },
+                                                  "descendant_pango": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 6
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {
+                                                    "nuc": [
+                                                      "C5736T",
+                                                      "C8841T",
+                                                      "C10604T",
+                                                      "A22664C",
+                                                      "T23019C",
+                                                      "C25132T"
+                                                    ],
+                                                    "ORF1a": [
+                                                      "A1824V",
+                                                      "T2859I",
+                                                      "P3447S"
+                                                    ],
+                                                    "S": [
+                                                      "I368L",
+                                                      "F486S"
+                                                    ]
+                                                  },
+                                                  "labels": {
+                                                    "aa": "ORF1a: A1824V, T2859I, P3447S; S: I368L, F486S",
+                                                    "nt": "C5736T, C8841T, C10604T, A22664C, T23019C, C25132T"
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "name": "NODE_0000013",
+                                                "node_attrs": {
+                                                  "div": 109,
+                                                  "descendant_pango": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 2
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {
+                                                    "nuc": [
+                                                      "C1420A",
+                                                      "T22662C"
+                                                    ],
+                                                    "S": [
+                                                      "V367A"
+                                                    ]
+                                                  },
+                                                  "labels": {
+                                                    "aa": "S: V367A",
+                                                    "nt": "C1420A, T22662C"
+                                                  }
+                                                },
+                                                "children": [
+                                                  {
+                                                    "name": "hCoV-19/Netherlands/NH-AUMC-001316/2023|EPI_ISL_18054466|2023-07-24",
+                                                    "node_attrs": {
+                                                      "div": 109,
+                                                      "Nextclade_pango": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "sample_label": {
+                                                        "value": "2023-07-24"
+                                                      },
+                                                      "Accession": {
+                                                        "value": "EPI_ISL_18054466"
+                                                      },
+                                                      "Collection date": {
+                                                        "value": "2023-07-24"
+                                                      },
+                                                      "descendant_pango": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 0
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {}
+                                                    }
+                                                  },
+                                                  {
+                                                    "name": "NODE_0000014",
+                                                    "node_attrs": {
+                                                      "div": 110,
+                                                      "descendant_pango": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 1
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {
+                                                        "nuc": [
+                                                          "A23301G"
+                                                        ],
+                                                        "S": [
+                                                          "Q580R"
+                                                        ]
+                                                      },
+                                                      "labels": {
+                                                        "aa": "S: Q580R",
+                                                        "nt": "A23301G"
+                                                      }
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "name": "hCoV-19/Netherlands/NH-AUMC-001352/2023|EPI_ISL_18241707|2023-08-30",
+                                                        "node_attrs": {
+                                                          "div": 112,
+                                                          "Nextclade_pango": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "sample_label": {
+                                                            "value": "2023-08-30"
+                                                          },
+                                                          "Accession": {
+                                                            "value": "EPI_ISL_18241707"
+                                                          },
+                                                          "Collection date": {
+                                                            "value": "2023-08-30"
+                                                          },
+                                                          "descendant_pango": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 2
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {
+                                                            "nuc": [
+                                                              "T18087C",
+                                                              "G29449T"
+                                                            ]
+                                                          },
+                                                          "labels": {
+                                                            "nt": "T18087C, G29449T"
+                                                          }
+                                                        }
+                                                      },
+                                                      {
+                                                        "name": "hCoV-19/Netherlands/NH-AUMC-001467/2023|EPI_ISL_18330957|2023-09-23",
+                                                        "node_attrs": {
+                                                          "div": 126,
+                                                          "Nextclade_pango": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "sample_label": {
+                                                            "value": "2023-09-23"
+                                                          },
+                                                          "Accession": {
+                                                            "value": "EPI_ISL_18330957"
+                                                          },
+                                                          "Collection date": {
+                                                            "value": "2023-09-23"
+                                                          },
+                                                          "descendant_pango": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 16
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {
+                                                            "nuc": [
+                                                              "G3259T",
+                                                              "C5284T",
+                                                              "C8727T",
+                                                              "T9157C",
+                                                              "G9203A",
+                                                              "T14910C",
+                                                              "C17135T",
+                                                              "G18674A",
+                                                              "A21650T",
+                                                              "G22139T",
+                                                              "C22673T",
+                                                              "A23060T",
+                                                              "C23280T",
+                                                              "T23423-",
+                                                              "C23424-",
+                                                              "T23425-",
+                                                              "G23426-",
+                                                              "T23427-",
+                                                              "T23428-",
+                                                              "A25103G",
+                                                              "A25967G",
+                                                              "G29717A"
+                                                            ],
+                                                            "ORF1a": [
+                                                              "Q998H",
+                                                              "A2821V",
+                                                              "D2980N"
+                                                            ],
+                                                            "ORF1ab": [
+                                                              "P1223L",
+                                                              "R1736K"
+                                                            ],
+                                                            "ORF3a": [
+                                                              "K192R"
+                                                            ],
+                                                            "S": [
+                                                              "N30Y",
+                                                              "V193L",
+                                                              "L371F",
+                                                              "N500Y",
+                                                              "T573I",
+                                                              "V620-",
+                                                              "S621-",
+                                                              "K1181E"
+                                                            ]
+                                                          },
+                                                          "labels": {
+                                                            "aa": "ORF1a: Q998H, A2821V, D2980N; ORF1ab: P1223L, R1736K; ORF3a: K192R; S: N30Y, V193L, L371F, N500Y, T573I, V620-, S621-, K1181E",
+                                                            "nt": "G3259T, C5284T, C8727T, T9157C, G9203A, T14910C, C17135T, G18674A, A21650T, G22139T, C22673T, A23060T, C23280T, T23423-, C23424-, T23425-, G23426-, T23427-, T23428-, A25103G, A25967G, G29717A"
+                                                          }
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "name": "NODE_0000015",
+                                        "node_attrs": {
+                                          "div": 95,
+                                          "descendant_pango": {
+                                            "value": "BA.1.17"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "BA.1.17"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 4
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {
+                                            "nuc": [
+                                              "C1420A",
+                                              "G9203A",
+                                              "T21652A",
+                                              "A22898G"
+                                            ],
+                                            "ORF1a": [
+                                              "D2980N"
+                                            ],
+                                            "S": [
+                                              "N30K",
+                                              "S446G"
+                                            ]
+                                          },
+                                          "labels": {
+                                            "aa": "ORF1a: D2980N; S: N30K, S446G",
+                                            "nt": "C1420A, G9203A, T21652A, A22898G"
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "name": "hCoV-19/Netherlands/NH-AUMC-001286/2023|EPI_ISL_17815222|2023-06-08",
+                                            "node_attrs": {
+                                              "div": 98,
+                                              "Nextclade_pango": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "sample_label": {
+                                                "value": "2023-06-08"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_17815222"
+                                              },
+                                              "Collection date": {
+                                                "value": "2023-06-08"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 3
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "C44T",
+                                                  "C23061A",
+                                                  "A29334G"
+                                                ],
+                                                "N": [
+                                                  "N354S"
+                                                ],
+                                                "S": [
+                                                  "T500N"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "N: N354S; S: T500N",
+                                                "nt": "C44T, C23061A, A29334G"
+                                              }
+                                            }
+                                          },
+                                          {
+                                            "name": "NODE_0000016",
+                                            "node_attrs": {
+                                              "div": 99,
+                                              "descendant_pango": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "BA.1.17"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 4
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "C18693T",
+                                                  "C20320T",
+                                                  "A21611G",
+                                                  "C22000T"
+                                                ],
+                                                "ORF1ab": [
+                                                  "H2285Y"
+                                                ],
+                                                "S": [
+                                                  "N17D"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "ORF1ab: H2285Y; S: N17D",
+                                                "nt": "C18693T, C20320T, A21611G, C22000T"
+                                              }
+                                            },
+                                            "children": [
+                                              {
+                                                "name": "hCoV-19/Netherlands/NH-AUMC-001188/2023|EPI_ISL_17535664|2023-04-13",
+                                                "node_attrs": {
+                                                  "div": 100,
+                                                  "Nextclade_pango": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "sample_label": {
+                                                    "value": "2023-04-13"
+                                                  },
+                                                  "Accession": {
+                                                    "value": "EPI_ISL_17535664"
+                                                  },
+                                                  "Collection date": {
+                                                    "value": "2023-04-13"
+                                                  },
+                                                  "descendant_pango": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 1
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {
+                                                    "nuc": [
+                                                      "A24942C"
+                                                    ],
+                                                    "S": [
+                                                      "D1127A"
+                                                    ]
+                                                  },
+                                                  "labels": {
+                                                    "aa": "S: D1127A",
+                                                    "nt": "A24942C"
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "name": "NODE_0000017",
+                                                "node_attrs": {
+                                                  "div": 101,
+                                                  "descendant_pango": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "BA.1.17"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 2
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {
+                                                    "nuc": [
+                                                      "G23587C",
+                                                      "C29358A"
+                                                    ],
+                                                    "N": [
+                                                      "T362K"
+                                                    ],
+                                                    "S": [
+                                                      "Q675H"
+                                                    ]
+                                                  },
+                                                  "labels": {
+                                                    "aa": "N: T362K; S: Q675H",
+                                                    "nt": "G23587C, C29358A"
+                                                  }
+                                                },
+                                                "children": [
+                                                  {
+                                                    "name": "hCoV-19/Netherlands/NH-AUMC-001217/2023|EPI_ISL_17621930|2023-04-26",
+                                                    "node_attrs": {
+                                                      "div": 107,
+                                                      "Nextclade_pango": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "sample_label": {
+                                                        "value": "2023-04-26"
+                                                      },
+                                                      "Accession": {
+                                                        "value": "EPI_ISL_17621930"
+                                                      },
+                                                      "Collection date": {
+                                                        "value": "2023-04-26"
+                                                      },
+                                                      "descendant_pango": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 6
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {
+                                                        "nuc": [
+                                                          "C21077T",
+                                                          "T22441A",
+                                                          "G23055A",
+                                                          "A23283T",
+                                                          "C23934T",
+                                                          "A24942G"
+                                                        ],
+                                                        "ORF1ab": [
+                                                          "T2537I"
+                                                        ],
+                                                        "S": [
+                                                          "R498Q",
+                                                          "D574V",
+                                                          "T791I",
+                                                          "D1127G"
+                                                        ]
+                                                      },
+                                                      "labels": {
+                                                        "aa": "ORF1ab: T2537I; S: R498Q, D574V, T791I, D1127G",
+                                                        "nt": "C21077T, T22441A, G23055A, A23283T, C23934T, A24942G"
+                                                      }
+                                                    }
+                                                  },
+                                                  {
+                                                    "name": "NODE_0000018",
+                                                    "node_attrs": {
+                                                      "div": 105,
+                                                      "descendant_pango": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "BA.1.17"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 4
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {
+                                                        "nuc": [
+                                                          "C8240T",
+                                                          "G22910A",
+                                                          "T23965C",
+                                                          "A28887C"
+                                                        ],
+                                                        "N": [
+                                                          "N205T"
+                                                        ],
+                                                        "ORF1a": [
+                                                          "H2659Y"
+                                                        ],
+                                                        "S": [
+                                                          "D450N"
+                                                        ]
+                                                      },
+                                                      "labels": {
+                                                        "aa": "N: N205T; ORF1a: H2659Y; S: D450N",
+                                                        "nt": "C8240T, G22910A, T23965C, A28887C"
+                                                      }
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "name": "hCoV-19/Netherlands/NH-AUMC-001080/2023|EPI_ISL_17389140|2023-03-23",
+                                                        "node_attrs": {
+                                                          "div": 105,
+                                                          "Nextclade_pango": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "sample_label": {
+                                                            "value": "2023-03-23"
+                                                          },
+                                                          "Accession": {
+                                                            "value": "EPI_ISL_17389140"
+                                                          },
+                                                          "Collection date": {
+                                                            "value": "2023-03-23"
+                                                          },
+                                                          "descendant_pango": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 0
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {}
+                                                        }
+                                                      },
+                                                      {
+                                                        "name": "NODE_0000019",
+                                                        "node_attrs": {
+                                                          "div": 111,
+                                                          "descendant_pango": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "BA.1.17"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 6
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {
+                                                            "nuc": [
+                                                              "C19572T",
+                                                              "C21789T",
+                                                              "C23061A",
+                                                              "G25334C",
+                                                              "G25455T",
+                                                              "C27630A"
+                                                            ],
+                                                            "ORF3a": [
+                                                              "K21N"
+                                                            ],
+                                                            "S": [
+                                                              "T76I",
+                                                              "T500N",
+                                                              "E1258Q"
+                                                            ]
+                                                          },
+                                                          "labels": {
+                                                            "aa": "ORF3a: K21N; S: T76I, T500N, E1258Q",
+                                                            "nt": "C19572T, C21789T, C23061A, G25334C, G25455T, C27630A"
+                                                          }
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "name": "NODE_0000020",
+                                                            "node_attrs": {
+                                                              "div": 112,
+                                                              "descendant_pango": {
+                                                                "value": "BA.1.17"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "BA.1.17"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 1
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {
+                                                                "nuc": [
+                                                                  "C26456T"
+                                                                ],
+                                                                "E": [
+                                                                  "P71L"
+                                                                ]
+                                                              },
+                                                              "labels": {
+                                                                "aa": "E: P71L",
+                                                                "nt": "C26456T"
+                                                              }
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "name": "hCoV-19/Netherlands/NH-AUMC-000972/2023|EPI_ISL_17241376|2023-03-13",
+                                                                "node_attrs": {
+                                                                  "div": 113,
+                                                                  "Nextclade_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "sample_label": {
+                                                                    "value": "2023-03-13"
+                                                                  },
+                                                                  "Accession": {
+                                                                    "value": "EPI_ISL_17241376"
+                                                                  },
+                                                                  "Collection date": {
+                                                                    "value": "2023-03-13"
+                                                                  },
+                                                                  "descendant_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 1
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {
+                                                                    "nuc": [
+                                                                      "C44T"
+                                                                    ]
+                                                                  },
+                                                                  "labels": {
+                                                                    "nt": "C44T"
+                                                                  }
+                                                                }
+                                                              },
+                                                              {
+                                                                "name": "hCoV-19/Netherlands/NH-AUMC-001284/2023|EPI_ISL_17783358|2023-06-05",
+                                                                "node_attrs": {
+                                                                  "div": 115,
+                                                                  "Nextclade_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "sample_label": {
+                                                                    "value": "2023-06-05"
+                                                                  },
+                                                                  "Accession": {
+                                                                    "value": "EPI_ISL_17783358"
+                                                                  },
+                                                                  "Collection date": {
+                                                                    "value": "2023-06-05"
+                                                                  },
+                                                                  "descendant_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 3
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {
+                                                                    "nuc": [
+                                                                      "A9840G",
+                                                                      "C19402T",
+                                                                      "C28928T"
+                                                                    ],
+                                                                    "N": [
+                                                                      "L219F"
+                                                                    ],
+                                                                    "ORF1a": [
+                                                                      "K3192R"
+                                                                    ],
+                                                                    "ORF1ab": [
+                                                                      "H1979Y"
+                                                                    ]
+                                                                  },
+                                                                  "labels": {
+                                                                    "aa": "N: L219F; ORF1a: K3192R; ORF1ab: H1979Y",
+                                                                    "nt": "A9840G, C19402T, C28928T"
+                                                                  }
+                                                                }
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "name": "NODE_0000021",
+                                                            "node_attrs": {
+                                                              "div": 112,
+                                                              "descendant_pango": {
+                                                                "value": "BA.1.17"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "BA.1.17"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 1
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {
+                                                                "nuc": [
+                                                                  "G1820A"
+                                                                ],
+                                                                "ORF1a": [
+                                                                  "G519S"
+                                                                ]
+                                                              },
+                                                              "labels": {
+                                                                "aa": "ORF1a: G519S",
+                                                                "nt": "G1820A"
+                                                              }
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "name": "hCoV-19/Netherlands/NH-AUMC-001245/2023|EPI_ISL_17654831|2023-05-08",
+                                                                "node_attrs": {
+                                                                  "div": 112,
+                                                                  "Nextclade_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "sample_label": {
+                                                                    "value": "2023-05-08"
+                                                                  },
+                                                                  "Accession": {
+                                                                    "value": "EPI_ISL_17654831"
+                                                                  },
+                                                                  "Collection date": {
+                                                                    "value": "2023-05-08"
+                                                                  },
+                                                                  "descendant_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 0
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {}
+                                                                }
+                                                              },
+                                                              {
+                                                                "name": "hCoV-19/Netherlands/NH-AUMC-001267/2023|EPI_ISL_17719162|2023-05-21",
+                                                                "node_attrs": {
+                                                                  "div": 113,
+                                                                  "Nextclade_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "sample_label": {
+                                                                    "value": "2023-05-21"
+                                                                  },
+                                                                  "Accession": {
+                                                                    "value": "EPI_ISL_17719162"
+                                                                  },
+                                                                  "Collection date": {
+                                                                    "value": "2023-05-21"
+                                                                  },
+                                                                  "descendant_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 1
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {
+                                                                    "nuc": [
+                                                                      "C44T"
+                                                                    ]
+                                                                  },
+                                                                  "labels": {
+                                                                    "nt": "C44T"
+                                                                  }
+                                                                }
+                                                              },
+                                                              {
+                                                                "name": "NODE_0000022",
+                                                                "node_attrs": {
+                                                                  "div": 115,
+                                                                  "descendant_pango": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "BA.1.17"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 3
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {
+                                                                    "nuc": [
+                                                                      "C3156T",
+                                                                      "T5074C",
+                                                                      "C23430T"
+                                                                    ],
+                                                                    "ORF1a": [
+                                                                      "A964V"
+                                                                    ],
+                                                                    "S": [
+                                                                      "A623V"
+                                                                    ]
+                                                                  },
+                                                                  "labels": {
+                                                                    "aa": "ORF1a: A964V; S: A623V",
+                                                                    "nt": "C3156T, T5074C, C23430T"
+                                                                  }
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "name": "hCoV-19/Netherlands/NH-AUMC-001300/2023|EPI_ISL_17838506|2023-06-19",
+                                                                    "node_attrs": {
+                                                                      "div": 117,
+                                                                      "Nextclade_pango": {
+                                                                        "value": "BA.1.17"
+                                                                      },
+                                                                      "sample_label": {
+                                                                        "value": "2023-06-19"
+                                                                      },
+                                                                      "Accession": {
+                                                                        "value": "EPI_ISL_17838506"
+                                                                      },
+                                                                      "Collection date": {
+                                                                        "value": "2023-06-19"
+                                                                      },
+                                                                      "descendant_pango": {
+                                                                        "value": "BA.1.17"
+                                                                      },
+                                                                      "curated_lineage": {
+                                                                        "value": "BA.1.17"
+                                                                      },
+                                                                      "Nucleotide substitutions on branch": {
+                                                                        "value": 2
+                                                                      }
+                                                                    },
+                                                                    "branch_attrs": {
+                                                                      "mutations": {
+                                                                        "nuc": [
+                                                                          "G45T",
+                                                                          "C1191T"
+                                                                        ],
+                                                                        "ORF1a": [
+                                                                          "P309L"
+                                                                        ]
+                                                                      },
+                                                                      "labels": {
+                                                                        "aa": "ORF1a: P309L",
+                                                                        "nt": "G45T, C1191T"
+                                                                      }
+                                                                    }
+                                                                  },
+                                                                  {
+                                                                    "name": "hCoV-19/Netherlands/NH-AUMC-001307/2023|EPI_ISL_17971223|2023-06-28",
+                                                                    "node_attrs": {
+                                                                      "div": 116,
+                                                                      "Nextclade_pango": {
+                                                                        "value": "BA.1.17"
+                                                                      },
+                                                                      "sample_label": {
+                                                                        "value": "2023-06-28"
+                                                                      },
+                                                                      "Accession": {
+                                                                        "value": "EPI_ISL_17971223"
+                                                                      },
+                                                                      "Collection date": {
+                                                                        "value": "2023-06-28"
+                                                                      },
+                                                                      "descendant_pango": {
+                                                                        "value": "BA.1.17"
+                                                                      },
+                                                                      "curated_lineage": {
+                                                                        "value": "BA.1.17"
+                                                                      },
+                                                                      "Nucleotide substitutions on branch": {
+                                                                        "value": 1
+                                                                      }
+                                                                    },
+                                                                    "branch_attrs": {
+                                                                      "mutations": {
+                                                                        "nuc": [
+                                                                          "C4113T"
+                                                                        ],
+                                                                        "ORF1a": [
+                                                                          "A1283V"
+                                                                        ]
+                                                                      },
+                                                                      "labels": {
+                                                                        "aa": "ORF1a: A1283V",
+                                                                        "nt": "C4113T"
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

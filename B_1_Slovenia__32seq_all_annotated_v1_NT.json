@@ -1,0 +1,2744 @@
+{
+  "version": "v2",
+  "meta": {
+    "title": "B.1 Slovenia — nucleotide substitutions",
+    "updated": "2026-12-31",
+    "display_defaults": {
+      "layout": "rect",
+      "distance_measure": "div",
+      "branch_label": "aa",
+      "sidebar": "closed",
+      "color_by": "curated_lineage",
+      "tip_label": "sample_label"
+    },
+    "genome_annotations": {
+      "nuc": {
+        "end": 29903,
+        "start": 1,
+        "strand": "+",
+        "type": "##sequence-region pragma",
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff"
+      },
+      "E": {
+        "end": 26472,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 26245,
+        "strand": "+",
+        "type": "gene"
+      },
+      "M": {
+        "end": 27191,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 26523,
+        "strand": "+",
+        "type": "gene"
+      },
+      "N": {
+        "end": 29533,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 28274,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF1a": {
+        "end": 13483,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 266,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF1ab": {
+        "end": 21555,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 13468,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF3a": {
+        "end": 26220,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 25393,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF3c": {
+        "end": 25582,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 25457,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF6": {
+        "end": 27387,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27202,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF7a": {
+        "end": 27759,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27394,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF7b": {
+        "end": 27887,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27756,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF8": {
+        "end": 28259,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27894,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF9b": {
+        "end": 28577,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 28284,
+        "strand": "+",
+        "type": "gene"
+      },
+      "S": {
+        "end": 25384,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 21563,
+        "strand": "+",
+        "type": "gene"
+      }
+    },
+    "colorings": [
+      {
+        "key": "gt",
+        "title": "Genotype",
+        "type": "categorical"
+      },
+      {
+        "key": "Nextclade_pango",
+        "title": "Pango lineage",
+        "type": "categorical"
+      },
+      {
+        "key": "descendant_pango",
+        "title": "Pango lineages among descendant tips",
+        "type": "categorical",
+        "scale": [
+          [
+            "B",
+            "#0072B2"
+          ],
+          [
+            "B.1",
+            "#D55E00"
+          ],
+          [
+            "B.1.149",
+            "#007F86"
+          ],
+          [
+            "Multiple lineages",
+            "#7845A5"
+          ]
+        ]
+      },
+      {
+        "key": "curated_lineage",
+        "title": "Pango lineage (curated)",
+        "type": "categorical",
+        "scale": [
+          [
+            "B",
+            "#0072B2"
+          ],
+          [
+            "B.1",
+            "#D55E00"
+          ],
+          [
+            "B.1.149",
+            "#007F86"
+          ]
+        ]
+      }
+    ],
+    "filters": [
+      "Nextclade_pango"
+    ],
+    "panels": [
+      "tree",
+      "entropy"
+    ],
+    "description": "Branch lengths count nucleotide substitutions. Displayed deletions do not add to the nucleotide distance.\n\nThe tree contains 40 distinct samples and the B and B.1 references from B_1_Slovenia__32seq_all_aligned.fasta. The same header and sequence appeared twice for EPI_ISL_1366562 and are represented by one tip. Samples with matching dates display their accession IDs. Every tip retains its full FASTA header.\n\nNextclade assigned 37 samples to B.1.149 and three to B.1. The tree is rooted on B. Colors follow the reference names and sample assignments. Branches shared by B.1 and B.1.149 samples are colored B.1.\n\nIQ-TREE 3 inferred the maximum-likelihood topology with the GTR model using the supplied alignment. UShER mapped nucleotide substitutions. Equally parsimonious changes were placed closer to the tips where possible. Internal branches with no changes were collapsed. Terminal gaps and ambiguous bases were treated as missing. The alignment contains no coding deletions."
+  },
+  "tree": {
+    "name": "NODE_0000000",
+    "node_attrs": {
+      "div": 0,
+      "descendant_pango": {
+        "value": "Multiple lineages"
+      },
+      "curated_lineage": {
+        "value": "B"
+      }
+    },
+    "branch_attrs": {
+      "mutations": {}
+    },
+    "children": [
+      {
+        "name": "B",
+        "node_attrs": {
+          "div": 0,
+          "Nextclade_pango": {
+            "value": "B"
+          },
+          "sample_label": {
+            "value": "B"
+          },
+          "descendant_pango": {
+            "value": "B"
+          },
+          "curated_lineage": {
+            "value": "B"
+          },
+          "Nucleotide substitutions on branch": {
+            "value": 0
+          }
+        },
+        "branch_attrs": {
+          "mutations": {}
+        }
+      },
+      {
+        "name": "NODE_0000001",
+        "node_attrs": {
+          "div": 4,
+          "descendant_pango": {
+            "value": "Multiple lineages"
+          },
+          "curated_lineage": {
+            "value": "B.1"
+          },
+          "Nucleotide substitutions on branch": {
+            "value": 4
+          }
+        },
+        "branch_attrs": {
+          "mutations": {
+            "nuc": [
+              "C241T",
+              "C3037T",
+              "C14408T",
+              "A23403G"
+            ],
+            "ORF1ab": [
+              "P314L"
+            ],
+            "S": [
+              "D614G"
+            ]
+          },
+          "labels": {
+            "aa": "ORF1ab: P314L; S: D614G",
+            "nt": "C241T, C3037T, C14408T, A23403G"
+          }
+        },
+        "children": [
+          {
+            "name": "B.1",
+            "node_attrs": {
+              "div": 4,
+              "Nextclade_pango": {
+                "value": "B.1"
+              },
+              "sample_label": {
+                "value": "B.1"
+              },
+              "descendant_pango": {
+                "value": "B.1"
+              },
+              "curated_lineage": {
+                "value": "B.1"
+              },
+              "Nucleotide substitutions on branch": {
+                "value": 0
+              }
+            },
+            "branch_attrs": {
+              "mutations": {}
+            }
+          },
+          {
+            "name": "NODE_0000002",
+            "node_attrs": {
+              "div": 5,
+              "descendant_pango": {
+                "value": "Multiple lineages"
+              },
+              "curated_lineage": {
+                "value": "B.1"
+              },
+              "Nucleotide substitutions on branch": {
+                "value": 1
+              }
+            },
+            "branch_attrs": {
+              "mutations": {
+                "nuc": [
+                  "C15324T"
+                ]
+              },
+              "labels": {
+                "nt": "C15324T"
+              }
+            },
+            "children": [
+              {
+                "name": "hCoV-19/Germany/BW-FR0152/2020|EPI_ISL_852812|2020-03-04",
+                "node_attrs": {
+                  "div": 5,
+                  "Nextclade_pango": {
+                    "value": "B.1"
+                  },
+                  "sample_label": {
+                    "value": "2020-03-04"
+                  },
+                  "Accession": {
+                    "value": "EPI_ISL_852812"
+                  },
+                  "Collection date": {
+                    "value": "2020-03-04"
+                  },
+                  "descendant_pango": {
+                    "value": "B.1"
+                  },
+                  "curated_lineage": {
+                    "value": "B.1"
+                  },
+                  "Nucleotide substitutions on branch": {
+                    "value": 0
+                  }
+                },
+                "branch_attrs": {
+                  "mutations": {
+                    "nuc": [
+                      "C29835-"
+                    ]
+                  },
+                  "labels": {
+                    "nt": "C29835-"
+                  }
+                }
+              },
+              {
+                "name": "hCoV-19/Austria/CeMM0829/2020|EPI_ISL_583724|2020-04-15",
+                "node_attrs": {
+                  "div": 5,
+                  "Nextclade_pango": {
+                    "value": "B.1"
+                  },
+                  "sample_label": {
+                    "value": "2020-04-15"
+                  },
+                  "Accession": {
+                    "value": "EPI_ISL_583724"
+                  },
+                  "Collection date": {
+                    "value": "2020-04-15"
+                  },
+                  "descendant_pango": {
+                    "value": "B.1"
+                  },
+                  "curated_lineage": {
+                    "value": "B.1"
+                  },
+                  "Nucleotide substitutions on branch": {
+                    "value": 0
+                  }
+                },
+                "branch_attrs": {
+                  "mutations": {}
+                }
+              },
+              {
+                "name": "NODE_0000003",
+                "node_attrs": {
+                  "div": 6,
+                  "descendant_pango": {
+                    "value": "Multiple lineages"
+                  },
+                  "curated_lineage": {
+                    "value": "B.1"
+                  },
+                  "Nucleotide substitutions on branch": {
+                    "value": 1
+                  }
+                },
+                "branch_attrs": {
+                  "mutations": {
+                    "nuc": [
+                      "C25904T"
+                    ],
+                    "ORF3a": [
+                      "S171L"
+                    ]
+                  },
+                  "labels": {
+                    "aa": "ORF3a: S171L",
+                    "nt": "C25904T"
+                  }
+                },
+                "children": [
+                  {
+                    "name": "hCoV-19/France/ARA-18783/2020|EPI_ISL_508974|2020-04-03",
+                    "node_attrs": {
+                      "div": 7,
+                      "Nextclade_pango": {
+                        "value": "B.1"
+                      },
+                      "sample_label": {
+                        "value": "2020-04-03"
+                      },
+                      "Accession": {
+                        "value": "EPI_ISL_508974"
+                      },
+                      "Collection date": {
+                        "value": "2020-04-03"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 1
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "T26504C"
+                        ]
+                      },
+                      "labels": {
+                        "nt": "T26504C"
+                      }
+                    }
+                  },
+                  {
+                    "name": "NODE_0000004",
+                    "node_attrs": {
+                      "div": 15,
+                      "descendant_pango": {
+                        "value": "B.1.149"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.149"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 9
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "C622T",
+                          "G4657T",
+                          "T5182C",
+                          "C11758T",
+                          "C12043T",
+                          "G16846T",
+                          "C16887T",
+                          "C25075T",
+                          "C28269T"
+                        ],
+                        "ORF1ab": [
+                          "D1127Y"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "ORF1ab: D1127Y",
+                        "nt": "C622T, G4657T, T5182C, C11758T, C12043T, G16846T, C16887T, C25075T, C28269T"
+                      }
+                    },
+                    "children": [
+                      {
+                        "name": "hCoV-19/Slovenia/21-7189/2020|EPI_ISL_1289889|2020-09-16",
+                        "node_attrs": {
+                          "div": 15,
+                          "Nextclade_pango": {
+                            "value": "B.1.149"
+                          },
+                          "sample_label": {
+                            "value": "2020-09-16"
+                          },
+                          "Accession": {
+                            "value": "EPI_ISL_1289889"
+                          },
+                          "Collection date": {
+                            "value": "2020-09-16"
+                          },
+                          "descendant_pango": {
+                            "value": "B.1.149"
+                          },
+                          "curated_lineage": {
+                            "value": "B.1.149"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 0
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {}
+                        }
+                      },
+                      {
+                        "name": "NODE_0000005",
+                        "node_attrs": {
+                          "div": 16,
+                          "descendant_pango": {
+                            "value": "B.1.149"
+                          },
+                          "curated_lineage": {
+                            "value": "B.1.149"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 1
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "C29733T"
+                            ]
+                          },
+                          "labels": {
+                            "nt": "C29733T"
+                          }
+                        },
+                        "children": [
+                          {
+                            "name": "hCoV-19/Slovenia/121112/2020|EPI_ISL_2886763|2020-10-07",
+                            "node_attrs": {
+                              "div": 16,
+                              "Nextclade_pango": {
+                                "value": "B.1.149"
+                              },
+                              "sample_label": {
+                                "value": "2020-10-07"
+                              },
+                              "Accession": {
+                                "value": "EPI_ISL_2886763"
+                              },
+                              "Collection date": {
+                                "value": "2020-10-07"
+                              },
+                              "descendant_pango": {
+                                "value": "B.1.149"
+                              },
+                              "curated_lineage": {
+                                "value": "B.1.149"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 0
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {}
+                            }
+                          },
+                          {
+                            "name": "NODE_0000006",
+                            "node_attrs": {
+                              "div": 17,
+                              "descendant_pango": {
+                                "value": "B.1.149"
+                              },
+                              "curated_lineage": {
+                                "value": "B.1.149"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 1
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "G26063T"
+                                ],
+                                "ORF3a": [
+                                  "G224V"
+                                ]
+                              },
+                              "labels": {
+                                "aa": "ORF3a: G224V",
+                                "nt": "G26063T"
+                              }
+                            },
+                            "children": [
+                              {
+                                "name": "hCoV-19/Slovenia/117088/2020|EPI_ISL_2886705|2020-10-03",
+                                "node_attrs": {
+                                  "div": 17,
+                                  "Nextclade_pango": {
+                                    "value": "B.1.149"
+                                  },
+                                  "sample_label": {
+                                    "value": "2020-10-03"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_2886705"
+                                  },
+                                  "Collection date": {
+                                    "value": "2020-10-03"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "B.1.149"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.149"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 0
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {}
+                                }
+                              },
+                              {
+                                "name": "hCoV-19/Slovenia/127047/2020|EPI_ISL_2886940|2020-10-10",
+                                "node_attrs": {
+                                  "div": 17,
+                                  "Nextclade_pango": {
+                                    "value": "B.1.149"
+                                  },
+                                  "sample_label": {
+                                    "value": "2020-10-10"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_2886940"
+                                  },
+                                  "Collection date": {
+                                    "value": "2020-10-10"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "B.1.149"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.149"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 0
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {}
+                                }
+                              },
+                              {
+                                "name": "NODE_0000007",
+                                "node_attrs": {
+                                  "div": 18,
+                                  "descendant_pango": {
+                                    "value": "B.1.149"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.149"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 1
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "C17626T"
+                                    ],
+                                    "ORF1ab": [
+                                      "H1387Y"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "ORF1ab: H1387Y",
+                                    "nt": "C17626T"
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "name": "hCoV-19/Slovenia/NK7859/2020|EPI_ISL_877433|2020-10-08",
+                                    "node_attrs": {
+                                      "div": 27,
+                                      "Nextclade_pango": {
+                                        "value": "B.1.149"
+                                      },
+                                      "sample_label": {
+                                        "value": "2020-10-08"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_877433"
+                                      },
+                                      "Collection date": {
+                                        "value": "2020-10-08"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "B.1.149"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "B.1.149"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 9
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "C2925T",
+                                          "T29851G",
+                                          "G29853A",
+                                          "C29854G",
+                                          "T29855C",
+                                          "C29857A",
+                                          "A29860-",
+                                          "G29861-",
+                                          "G29862-",
+                                          "G29864A",
+                                          "G29868C",
+                                          "A29872T"
+                                        ],
+                                        "ORF1a": [
+                                          "S887F"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "aa": "ORF1a: S887F",
+                                        "nt": "C2925T, T29851G, G29853A, C29854G, T29855C, C29857A, A29860-, G29861-, G29862-, G29864A, G29868C, A29872T"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "name": "NODE_0000008",
+                                    "node_attrs": {
+                                      "div": 22,
+                                      "descendant_pango": {
+                                        "value": "B.1.149"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "B.1.149"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 4
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "C9165T",
+                                          "G11083T",
+                                          "C20719T",
+                                          "C21058T"
+                                        ],
+                                        "ORF1a": [
+                                          "T2967I",
+                                          "L3606F"
+                                        ],
+                                        "ORF1ab": [
+                                          "P2531S"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "aa": "ORF1a: T2967I, L3606F; ORF1ab: P2531S",
+                                        "nt": "C9165T, G11083T, C20719T, C21058T"
+                                      }
+                                    },
+                                    "children": [
+                                      {
+                                        "name": "hCoV-19/Slovenia/260651/2020|EPI_ISL_1366562|2020-12-08",
+                                        "node_attrs": {
+                                          "div": 22,
+                                          "Nextclade_pango": {
+                                            "value": "B.1.149"
+                                          },
+                                          "sample_label": {
+                                            "value": "2020-12-08"
+                                          },
+                                          "Accession": {
+                                            "value": "EPI_ISL_1366562"
+                                          },
+                                          "Collection date": {
+                                            "value": "2020-12-08"
+                                          },
+                                          "descendant_pango": {
+                                            "value": "B.1.149"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "B.1.149"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 0
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {}
+                                        }
+                                      },
+                                      {
+                                        "name": "NODE_0000009",
+                                        "node_attrs": {
+                                          "div": 23,
+                                          "descendant_pango": {
+                                            "value": "B.1.149"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "B.1.149"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 1
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {
+                                            "nuc": [
+                                              "A20268G"
+                                            ]
+                                          },
+                                          "labels": {
+                                            "nt": "A20268G"
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "name": "hCoV-19/Slovenia/30171/2021|EPI_ISL_1366563|2021-01-16",
+                                            "node_attrs": {
+                                              "div": 26,
+                                              "Nextclade_pango": {
+                                                "value": "B.1.149"
+                                              },
+                                              "sample_label": {
+                                                "value": "2021-01-16"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_1366563"
+                                              },
+                                              "Collection date": {
+                                                "value": "2021-01-16"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "B.1.149"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.149"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 3
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "A10912G",
+                                                  "G19398T",
+                                                  "C25916T"
+                                                ],
+                                                "ORF1ab": [
+                                                  "E1977D"
+                                                ],
+                                                "ORF3a": [
+                                                  "T175I"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "ORF1ab: E1977D; ORF3a: T175I",
+                                                "nt": "A10912G, G19398T, C25916T"
+                                              }
+                                            }
+                                          },
+                                          {
+                                            "name": "hCoV-19/Slovenia/92559/2021|EPI_ISL_1366571|2021-02-20",
+                                            "node_attrs": {
+                                              "div": 24,
+                                              "Nextclade_pango": {
+                                                "value": "B.1.149"
+                                              },
+                                              "sample_label": {
+                                                "value": "2021-02-20"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_1366571"
+                                              },
+                                              "Collection date": {
+                                                "value": "2021-02-20"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "B.1.149"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.149"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 1
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "C5178T"
+                                                ],
+                                                "ORF1a": [
+                                                  "T1638I"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "ORF1a: T1638I",
+                                                "nt": "C5178T"
+                                              }
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "name": "NODE_0000010",
+                                        "node_attrs": {
+                                          "div": 23,
+                                          "descendant_pango": {
+                                            "value": "B.1.149"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "B.1.149"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 1
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {
+                                            "nuc": [
+                                              "C5178T"
+                                            ],
+                                            "ORF1a": [
+                                              "T1638I"
+                                            ]
+                                          },
+                                          "labels": {
+                                            "aa": "ORF1a: T1638I",
+                                            "nt": "C5178T"
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "name": "NODE_0000011",
+                                            "node_attrs": {
+                                              "div": 24,
+                                              "descendant_pango": {
+                                                "value": "B.1.149"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.149"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 1
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "C21575T"
+                                                ],
+                                                "S": [
+                                                  "L5F"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "S: L5F",
+                                                "nt": "C21575T"
+                                              }
+                                            },
+                                            "children": [
+                                              {
+                                                "name": "hCoV-19/Slovenia/49497/2021|EPI_ISL_1366565|2021-01-27",
+                                                "node_attrs": {
+                                                  "div": 24,
+                                                  "Nextclade_pango": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "sample_label": {
+                                                    "value": "2021-01-27"
+                                                  },
+                                                  "Accession": {
+                                                    "value": "EPI_ISL_1366565"
+                                                  },
+                                                  "Collection date": {
+                                                    "value": "2021-01-27"
+                                                  },
+                                                  "descendant_pango": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 0
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {}
+                                                }
+                                              },
+                                              {
+                                                "name": "NODE_0000012",
+                                                "node_attrs": {
+                                                  "div": 26,
+                                                  "descendant_pango": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 2
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {
+                                                    "nuc": [
+                                                      "A10912G",
+                                                      "C19868T"
+                                                    ],
+                                                    "ORF1ab": [
+                                                      "T2134I"
+                                                    ]
+                                                  },
+                                                  "labels": {
+                                                    "aa": "ORF1ab: T2134I",
+                                                    "nt": "A10912G, C19868T"
+                                                  }
+                                                },
+                                                "children": [
+                                                  {
+                                                    "name": "hCoV-19/Slovenia/61729/2021|EPI_ISL_1366567|2021-02-03",
+                                                    "node_attrs": {
+                                                      "div": 26,
+                                                      "Nextclade_pango": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "sample_label": {
+                                                        "value": "2021-02-03"
+                                                      },
+                                                      "Accession": {
+                                                        "value": "EPI_ISL_1366567"
+                                                      },
+                                                      "Collection date": {
+                                                        "value": "2021-02-03"
+                                                      },
+                                                      "descendant_pango": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 0
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {}
+                                                    }
+                                                  },
+                                                  {
+                                                    "name": "hCoV-19/Slovenia/220094/2021|EPI_ISL_2931884|2021-04-24",
+                                                    "node_attrs": {
+                                                      "div": 26,
+                                                      "Nextclade_pango": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "sample_label": {
+                                                        "value": "2021-04-24"
+                                                      },
+                                                      "Accession": {
+                                                        "value": "EPI_ISL_2931884"
+                                                      },
+                                                      "Collection date": {
+                                                        "value": "2021-04-24"
+                                                      },
+                                                      "descendant_pango": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 0
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {}
+                                                    }
+                                                  },
+                                                  {
+                                                    "name": "NODE_0000013",
+                                                    "node_attrs": {
+                                                      "div": 27,
+                                                      "descendant_pango": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 1
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {
+                                                        "nuc": [
+                                                          "C14230T"
+                                                        ],
+                                                        "ORF1ab": [
+                                                          "P255S"
+                                                        ]
+                                                      },
+                                                      "labels": {
+                                                        "aa": "ORF1ab: P255S",
+                                                        "nt": "C14230T"
+                                                      }
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "name": "hCoV-19/Slovenia/55427/2021|EPI_ISL_1366566|2021-01-30",
+                                                        "node_attrs": {
+                                                          "div": 28,
+                                                          "Nextclade_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "sample_label": {
+                                                            "value": "2021-01-30"
+                                                          },
+                                                          "Accession": {
+                                                            "value": "EPI_ISL_1366566"
+                                                          },
+                                                          "Collection date": {
+                                                            "value": "2021-01-30"
+                                                          },
+                                                          "descendant_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 1
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {
+                                                            "nuc": [
+                                                              "C4893T"
+                                                            ],
+                                                            "ORF1a": [
+                                                              "T1543I"
+                                                            ]
+                                                          },
+                                                          "labels": {
+                                                            "aa": "ORF1a: T1543I",
+                                                            "nt": "C4893T"
+                                                          }
+                                                        }
+                                                      },
+                                                      {
+                                                        "name": "hCoV-19/Slovenia/173799/2021|EPI_ISL_1668823|2021-03-30",
+                                                        "node_attrs": {
+                                                          "div": 27,
+                                                          "Nextclade_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "sample_label": {
+                                                            "value": "2021-03-30"
+                                                          },
+                                                          "Accession": {
+                                                            "value": "EPI_ISL_1668823"
+                                                          },
+                                                          "Collection date": {
+                                                            "value": "2021-03-30"
+                                                          },
+                                                          "descendant_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 0
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {}
+                                                        }
+                                                      },
+                                                      {
+                                                        "name": "NODE_0000014",
+                                                        "node_attrs": {
+                                                          "div": 28,
+                                                          "descendant_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 1
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {
+                                                            "nuc": [
+                                                              "G11876T"
+                                                            ],
+                                                            "ORF1a": [
+                                                              "V3871F"
+                                                            ]
+                                                          },
+                                                          "labels": {
+                                                            "aa": "ORF1a: V3871F",
+                                                            "nt": "G11876T"
+                                                          }
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "name": "hCoV-19/Slovenia/36750/2021|EPI_ISL_1366564|2021-01-20",
+                                                            "node_attrs": {
+                                                              "div": 31,
+                                                              "Nextclade_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "sample_label": {
+                                                                "value": "2021-01-20"
+                                                              },
+                                                              "Accession": {
+                                                                "value": "EPI_ISL_1366564"
+                                                              },
+                                                              "Collection date": {
+                                                                "value": "2021-01-20"
+                                                              },
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 3
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {
+                                                                "nuc": [
+                                                                  "T5178C",
+                                                                  "T21575C",
+                                                                  "C25916T"
+                                                                ],
+                                                                "ORF1a": [
+                                                                  "I1638T"
+                                                                ],
+                                                                "ORF3a": [
+                                                                  "T175I"
+                                                                ],
+                                                                "S": [
+                                                                  "F5L"
+                                                                ]
+                                                              },
+                                                              "labels": {
+                                                                "aa": "ORF1a: I1638T; ORF3a: T175I; S: F5L",
+                                                                "nt": "T5178C, T21575C, C25916T"
+                                                              }
+                                                            }
+                                                          },
+                                                          {
+                                                            "name": "hCoV-19/Slovenia/67763/2021|EPI_ISL_1366568|2021-02-06",
+                                                            "node_attrs": {
+                                                              "div": 28,
+                                                              "Nextclade_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "sample_label": {
+                                                                "value": "2021-02-06"
+                                                              },
+                                                              "Accession": {
+                                                                "value": "EPI_ISL_1366568"
+                                                              },
+                                                              "Collection date": {
+                                                                "value": "2021-02-06"
+                                                              },
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 0
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {}
+                                                            }
+                                                          },
+                                                          {
+                                                            "name": "hCoV-19/Slovenia/72612/2021|EPI_ISL_1366569|2021-02-10",
+                                                            "node_attrs": {
+                                                              "div": 28,
+                                                              "Nextclade_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "sample_label": {
+                                                                "value": "2021-02-10"
+                                                              },
+                                                              "Accession": {
+                                                                "value": "EPI_ISL_1366569"
+                                                              },
+                                                              "Collection date": {
+                                                                "value": "2021-02-10"
+                                                              },
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 0
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {}
+                                                            }
+                                                          },
+                                                          {
+                                                            "name": "hCoV-19/Slovenia/100227/2021|EPI_ISL_1366572|2021-02-24",
+                                                            "node_attrs": {
+                                                              "div": 28,
+                                                              "Nextclade_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "sample_label": {
+                                                                "value": "2021-02-24"
+                                                              },
+                                                              "Accession": {
+                                                                "value": "EPI_ISL_1366572"
+                                                              },
+                                                              "Collection date": {
+                                                                "value": "2021-02-24"
+                                                              },
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 0
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {}
+                                                            }
+                                                          },
+                                                          {
+                                                            "name": "hCoV-19/Slovenia/191437/2021|EPI_ISL_1668825|2021-04-08",
+                                                            "node_attrs": {
+                                                              "div": 31,
+                                                              "Nextclade_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "sample_label": {
+                                                                "value": "2021-04-08"
+                                                              },
+                                                              "Accession": {
+                                                                "value": "EPI_ISL_1668825"
+                                                              },
+                                                              "Collection date": {
+                                                                "value": "2021-04-08"
+                                                              },
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 3
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {
+                                                                "nuc": [
+                                                                  "A4229C",
+                                                                  "A22003T",
+                                                                  "T26023C"
+                                                                ],
+                                                                "ORF1a": [
+                                                                  "T1322P"
+                                                                ],
+                                                                "ORF3a": [
+                                                                  "Y211H"
+                                                                ],
+                                                                "S": [
+                                                                  "K147N"
+                                                                ]
+                                                              },
+                                                              "labels": {
+                                                                "aa": "ORF1a: T1322P; ORF3a: Y211H; S: K147N",
+                                                                "nt": "A4229C, A22003T, T26023C"
+                                                              }
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "name": "NODE_0000015",
+                                            "node_attrs": {
+                                              "div": 24,
+                                              "descendant_pango": {
+                                                "value": "B.1.149"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.149"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 1
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "G19648T"
+                                                ],
+                                                "ORF1ab": [
+                                                  "V2061L"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "ORF1ab: V2061L",
+                                                "nt": "G19648T"
+                                              }
+                                            },
+                                            "children": [
+                                              {
+                                                "name": "hCoV-19/Slovenia/85246/2021|EPI_ISL_1366570|2021-02-17",
+                                                "node_attrs": {
+                                                  "div": 24,
+                                                  "Nextclade_pango": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "sample_label": {
+                                                    "value": "2021-02-17"
+                                                  },
+                                                  "Accession": {
+                                                    "value": "EPI_ISL_1366570"
+                                                  },
+                                                  "Collection date": {
+                                                    "value": "2021-02-17"
+                                                  },
+                                                  "descendant_pango": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 0
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {}
+                                                }
+                                              },
+                                              {
+                                                "name": "NODE_0000016",
+                                                "node_attrs": {
+                                                  "div": 25,
+                                                  "descendant_pango": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "B.1.149"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 1
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {
+                                                    "nuc": [
+                                                      "C21588T"
+                                                    ],
+                                                    "S": [
+                                                      "P9L"
+                                                    ]
+                                                  },
+                                                  "labels": {
+                                                    "aa": "S: P9L",
+                                                    "nt": "C21588T"
+                                                  }
+                                                },
+                                                "children": [
+                                                  {
+                                                    "name": "hCoV-19/Slovenia/135804/2021|EPI_ISL_1668821|2021-03-15",
+                                                    "node_attrs": {
+                                                      "div": 26,
+                                                      "Nextclade_pango": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "sample_label": {
+                                                        "value": "2021-03-15"
+                                                      },
+                                                      "Accession": {
+                                                        "value": "EPI_ISL_1668821"
+                                                      },
+                                                      "Collection date": {
+                                                        "value": "2021-03-15"
+                                                      },
+                                                      "descendant_pango": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 1
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {
+                                                        "nuc": [
+                                                          "A10912G"
+                                                        ]
+                                                      },
+                                                      "labels": {
+                                                        "nt": "A10912G"
+                                                      }
+                                                    }
+                                                  },
+                                                  {
+                                                    "name": "NODE_0000017",
+                                                    "node_attrs": {
+                                                      "div": 27,
+                                                      "descendant_pango": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "curated_lineage": {
+                                                        "value": "B.1.149"
+                                                      },
+                                                      "Nucleotide substitutions on branch": {
+                                                        "value": 2
+                                                      }
+                                                    },
+                                                    "branch_attrs": {
+                                                      "mutations": {
+                                                        "nuc": [
+                                                          "A4235G",
+                                                          "G15814A"
+                                                        ],
+                                                        "ORF1a": [
+                                                          "N1324D"
+                                                        ],
+                                                        "ORF1ab": [
+                                                          "V783I"
+                                                        ]
+                                                      },
+                                                      "labels": {
+                                                        "aa": "ORF1a: N1324D; ORF1ab: V783I",
+                                                        "nt": "A4235G, G15814A"
+                                                      }
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "name": "hCoV-19/Slovenia/112845/2021|EPI_ISL_1366573|2021-03-03",
+                                                        "node_attrs": {
+                                                          "div": 27,
+                                                          "Nextclade_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "sample_label": {
+                                                            "value": "2021-03-03"
+                                                          },
+                                                          "Accession": {
+                                                            "value": "EPI_ISL_1366573"
+                                                          },
+                                                          "Collection date": {
+                                                            "value": "2021-03-03"
+                                                          },
+                                                          "descendant_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 0
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {}
+                                                        }
+                                                      },
+                                                      {
+                                                        "name": "hCoV-19/Slovenia/151101/2021|EPI_ISL_1668822|2021-03-22",
+                                                        "node_attrs": {
+                                                          "div": 28,
+                                                          "Nextclade_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "sample_label": {
+                                                            "value": "2021-03-22"
+                                                          },
+                                                          "Accession": {
+                                                            "value": "EPI_ISL_1668822"
+                                                          },
+                                                          "Collection date": {
+                                                            "value": "2021-03-22"
+                                                          },
+                                                          "descendant_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 1
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {
+                                                            "nuc": [
+                                                              "T21363C"
+                                                            ]
+                                                          },
+                                                          "labels": {
+                                                            "nt": "T21363C"
+                                                          }
+                                                        }
+                                                      },
+                                                      {
+                                                        "name": "hCoV-19/Slovenia/184059/2021|EPI_ISL_1668824|2021-04-03",
+                                                        "node_attrs": {
+                                                          "div": 27,
+                                                          "Nextclade_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "sample_label": {
+                                                            "value": "2021-04-03"
+                                                          },
+                                                          "Accession": {
+                                                            "value": "EPI_ISL_1668824"
+                                                          },
+                                                          "Collection date": {
+                                                            "value": "2021-04-03"
+                                                          },
+                                                          "descendant_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 0
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {}
+                                                        }
+                                                      },
+                                                      {
+                                                        "name": "NODE_0000018",
+                                                        "node_attrs": {
+                                                          "div": 29,
+                                                          "descendant_pango": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "curated_lineage": {
+                                                            "value": "B.1.149"
+                                                          },
+                                                          "Nucleotide substitutions on branch": {
+                                                            "value": 2
+                                                          }
+                                                        },
+                                                        "branch_attrs": {
+                                                          "mutations": {
+                                                            "nuc": [
+                                                              "A21993G",
+                                                              "C28893T"
+                                                            ],
+                                                            "N": [
+                                                              "P207L"
+                                                            ],
+                                                            "S": [
+                                                              "Y144C"
+                                                            ]
+                                                          },
+                                                          "labels": {
+                                                            "aa": "N: P207L; S: Y144C",
+                                                            "nt": "A21993G, C28893T"
+                                                          }
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "name": "hCoV-19/Slovenia/226168/2021|EPI_ISL_2931896|2021-04-29",
+                                                            "node_attrs": {
+                                                              "div": 29,
+                                                              "Nextclade_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "sample_label": {
+                                                                "value": "2021-04-29"
+                                                              },
+                                                              "Accession": {
+                                                                "value": "EPI_ISL_2931896"
+                                                              },
+                                                              "Collection date": {
+                                                                "value": "2021-04-29"
+                                                              },
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 0
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {
+                                                                "nuc": [
+                                                                  "T28269-"
+                                                                ]
+                                                              },
+                                                              "labels": {
+                                                                "nt": "T28269-"
+                                                              }
+                                                            }
+                                                          },
+                                                          {
+                                                            "name": "hCoV-19/Slovenia/230431/2021|EPI_ISL_2931903|2021-05-02",
+                                                            "node_attrs": {
+                                                              "div": 29,
+                                                              "Nextclade_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "sample_label": {
+                                                                "value": "2021-05-02"
+                                                              },
+                                                              "Accession": {
+                                                                "value": "EPI_ISL_2931903"
+                                                              },
+                                                              "Collection date": {
+                                                                "value": "2021-05-02"
+                                                              },
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 0
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {}
+                                                            }
+                                                          },
+                                                          {
+                                                            "name": "NODE_0000019",
+                                                            "node_attrs": {
+                                                              "div": 30,
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 1
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {
+                                                                "nuc": [
+                                                                  "G15109A"
+                                                                ],
+                                                                "ORF1ab": [
+                                                                  "V548I"
+                                                                ]
+                                                              },
+                                                              "labels": {
+                                                                "aa": "ORF1ab: V548I",
+                                                                "nt": "G15109A"
+                                                              }
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "name": "hCoV-19/Slovenia/206464/2021|EPI_ISL_2931876|2021-04-16",
+                                                                "node_attrs": {
+                                                                  "div": 30,
+                                                                  "Nextclade_pango": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "sample_label": {
+                                                                    "value": "2021-04-16"
+                                                                  },
+                                                                  "Accession": {
+                                                                    "value": "EPI_ISL_2931876"
+                                                                  },
+                                                                  "Collection date": {
+                                                                    "value": "2021-04-16"
+                                                                  },
+                                                                  "descendant_pango": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 0
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {}
+                                                                }
+                                                              },
+                                                              {
+                                                                "name": "NODE_0000020",
+                                                                "node_attrs": {
+                                                                  "div": 37,
+                                                                  "descendant_pango": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 7
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {
+                                                                    "nuc": [
+                                                                      "G3185A",
+                                                                      "G4235A",
+                                                                      "G4656A",
+                                                                      "T5178G",
+                                                                      "G10610T",
+                                                                      "T12862C",
+                                                                      "C26807T",
+                                                                      "T28269-",
+                                                                      "G29736-",
+                                                                      "G29737-",
+                                                                      "C29738-",
+                                                                      "C29739-",
+                                                                      "A29740-",
+                                                                      "C29741-",
+                                                                      "G29742-",
+                                                                      "C29743-",
+                                                                      "G29744-",
+                                                                      "G29745-",
+                                                                      "A29746-",
+                                                                      "G29747-",
+                                                                      "T29748-",
+                                                                      "A29749-",
+                                                                      "C29750-",
+                                                                      "G29751-",
+                                                                      "A29752-",
+                                                                      "T29753-",
+                                                                      "C29754-",
+                                                                      "G29755-",
+                                                                      "A29756-"
+                                                                    ],
+                                                                    "ORF1a": [
+                                                                      "E974K",
+                                                                      "D1324N",
+                                                                      "R1464H",
+                                                                      "I1638S",
+                                                                      "V3449F"
+                                                                    ]
+                                                                  },
+                                                                  "labels": {
+                                                                    "aa": "ORF1a: E974K, D1324N, R1464H, I1638S, V3449F",
+                                                                    "nt": "G3185A, G4235A, G4656A, T5178G, G10610T, T12862C, C26807T, T28269-, G29736-, G29737-, C29738-, C29739-, A29740-, C29741-, G29742-, C29743-, G29744-, G29745-, A29746-, G29747-, T29748-, A29749-, C29750-, G29751-, A29752-, T29753-, C29754-, G29755-, A29756-"
+                                                                  }
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "name": "hCoV-19/Slovenia/301170/2021|EPI_ISL_3426474|2021-06-28",
+                                                                    "node_attrs": {
+                                                                      "div": 45,
+                                                                      "Nextclade_pango": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "sample_label": {
+                                                                        "value": "2021-06-28"
+                                                                      },
+                                                                      "Accession": {
+                                                                        "value": "EPI_ISL_3426474"
+                                                                      },
+                                                                      "Collection date": {
+                                                                        "value": "2021-06-28"
+                                                                      },
+                                                                      "descendant_pango": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "curated_lineage": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "Nucleotide substitutions on branch": {
+                                                                        "value": 8
+                                                                      }
+                                                                    },
+                                                                    "branch_attrs": {
+                                                                      "mutations": {
+                                                                        "nuc": [
+                                                                          "G216A",
+                                                                          "G569A",
+                                                                          "T2394C",
+                                                                          "C3267T",
+                                                                          "A4362C",
+                                                                          "C9487T",
+                                                                          "G16402T",
+                                                                          "T27560A",
+                                                                          "A29735-",
+                                                                          "G29757-",
+                                                                          "T29758-"
+                                                                        ],
+                                                                        "ORF1a": [
+                                                                          "E102K",
+                                                                          "V710A",
+                                                                          "T1001I",
+                                                                          "E1366A"
+                                                                        ],
+                                                                        "ORF1ab": [
+                                                                          "D979Y"
+                                                                        ],
+                                                                        "ORF7a": [
+                                                                          "L56Q"
+                                                                        ]
+                                                                      },
+                                                                      "labels": {
+                                                                        "aa": "ORF1a: E102K, V710A, T1001I, E1366A; ORF1ab: D979Y; ORF7a: L56Q",
+                                                                        "nt": "G216A, G569A, T2394C, C3267T, A4362C, C9487T, G16402T, T27560A, A29735-, G29757-, T29758-"
+                                                                      }
+                                                                    }
+                                                                  },
+                                                                  {
+                                                                    "name": "NODE_0000021",
+                                                                    "node_attrs": {
+                                                                      "div": 42,
+                                                                      "descendant_pango": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "curated_lineage": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "Nucleotide substitutions on branch": {
+                                                                        "value": 5
+                                                                      }
+                                                                    },
+                                                                    "branch_attrs": {
+                                                                      "mutations": {
+                                                                        "nuc": [
+                                                                          "C1853A",
+                                                                          "G16411A",
+                                                                          "G20110A",
+                                                                          "T23332C",
+                                                                          "T27634C"
+                                                                        ],
+                                                                        "ORF1a": [
+                                                                          "L530M"
+                                                                        ],
+                                                                        "ORF1ab": [
+                                                                          "D982N",
+                                                                          "G2215R"
+                                                                        ],
+                                                                        "ORF7a": [
+                                                                          "S81P"
+                                                                        ]
+                                                                      },
+                                                                      "labels": {
+                                                                        "aa": "ORF1a: L530M; ORF1ab: D982N, G2215R; ORF7a: S81P",
+                                                                        "nt": "C1853A, G16411A, G20110A, T23332C, T27634C"
+                                                                      }
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "name": "hCoV-19/Slovenia/292772/2021|EPI_ISL_2966985|2021-06-15",
+                                                                        "node_attrs": {
+                                                                          "div": 42,
+                                                                          "Nextclade_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "sample_label": {
+                                                                            "value": "2021-06-15 · EPI_ISL_2966985"
+                                                                          },
+                                                                          "Accession": {
+                                                                            "value": "EPI_ISL_2966985"
+                                                                          },
+                                                                          "Collection date": {
+                                                                            "value": "2021-06-15"
+                                                                          },
+                                                                          "descendant_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "curated_lineage": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "Nucleotide substitutions on branch": {
+                                                                            "value": 0
+                                                                          }
+                                                                        },
+                                                                        "branch_attrs": {
+                                                                          "mutations": {
+                                                                            "nuc": [
+                                                                              "G29757-",
+                                                                              "T29758-",
+                                                                              "G29759-"
+                                                                            ]
+                                                                          },
+                                                                          "labels": {
+                                                                            "nt": "G29757-, T29758-, G29759-"
+                                                                          }
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "name": "hCoV-19/Slovenia/291938/2021|EPI_ISL_3030118|2021-06-15",
+                                                                        "node_attrs": {
+                                                                          "div": 42,
+                                                                          "Nextclade_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "sample_label": {
+                                                                            "value": "2021-06-15 · EPI_ISL_3030118"
+                                                                          },
+                                                                          "Accession": {
+                                                                            "value": "EPI_ISL_3030118"
+                                                                          },
+                                                                          "Collection date": {
+                                                                            "value": "2021-06-15"
+                                                                          },
+                                                                          "descendant_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "curated_lineage": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "Nucleotide substitutions on branch": {
+                                                                            "value": 0
+                                                                          }
+                                                                        },
+                                                                        "branch_attrs": {
+                                                                          "mutations": {
+                                                                            "nuc": [
+                                                                              "T29733-",
+                                                                              "G29734-",
+                                                                              "A29735-"
+                                                                            ]
+                                                                          },
+                                                                          "labels": {
+                                                                            "nt": "T29733-, G29734-, A29735-"
+                                                                          }
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "name": "hCoV-19/Slovenia/296418/2021|EPI_ISL_3039352|2021-06-21",
+                                                                        "node_attrs": {
+                                                                          "div": 43,
+                                                                          "Nextclade_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "sample_label": {
+                                                                            "value": "2021-06-21"
+                                                                          },
+                                                                          "Accession": {
+                                                                            "value": "EPI_ISL_3039352"
+                                                                          },
+                                                                          "Collection date": {
+                                                                            "value": "2021-06-21"
+                                                                          },
+                                                                          "descendant_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "curated_lineage": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "Nucleotide substitutions on branch": {
+                                                                            "value": 1
+                                                                          }
+                                                                        },
+                                                                        "branch_attrs": {
+                                                                          "mutations": {
+                                                                            "nuc": [
+                                                                              "G7252A",
+                                                                              "G29757-",
+                                                                              "T29758-",
+                                                                              "G29759-"
+                                                                            ]
+                                                                          },
+                                                                          "labels": {
+                                                                            "nt": "G7252A, G29757-, T29758-, G29759-"
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "name": "NODE_0000022",
+                                                            "node_attrs": {
+                                                              "div": 30,
+                                                              "descendant_pango": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "curated_lineage": {
+                                                                "value": "B.1.149"
+                                                              },
+                                                              "Nucleotide substitutions on branch": {
+                                                                "value": 1
+                                                              }
+                                                            },
+                                                            "branch_attrs": {
+                                                              "mutations": {
+                                                                "nuc": [
+                                                                  "G4235A"
+                                                                ],
+                                                                "ORF1a": [
+                                                                  "D1324N"
+                                                                ]
+                                                              },
+                                                              "labels": {
+                                                                "aa": "ORF1a: D1324N",
+                                                                "nt": "G4235A"
+                                                              }
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "name": "hCoV-19/Slovenia/126605/2021|EPI_ISL_1403404|2021-03-10",
+                                                                "node_attrs": {
+                                                                  "div": 30,
+                                                                  "Nextclade_pango": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "sample_label": {
+                                                                    "value": "2021-03-10"
+                                                                  },
+                                                                  "Accession": {
+                                                                    "value": "EPI_ISL_1403404"
+                                                                  },
+                                                                  "Collection date": {
+                                                                    "value": "2021-03-10"
+                                                                  },
+                                                                  "descendant_pango": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 0
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {}
+                                                                }
+                                                              },
+                                                              {
+                                                                "name": "NODE_0000023",
+                                                                "node_attrs": {
+                                                                  "div": 31,
+                                                                  "descendant_pango": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "curated_lineage": {
+                                                                    "value": "B.1.149"
+                                                                  },
+                                                                  "Nucleotide substitutions on branch": {
+                                                                    "value": 1
+                                                                  }
+                                                                },
+                                                                "branch_attrs": {
+                                                                  "mutations": {
+                                                                    "nuc": [
+                                                                      "A4229C"
+                                                                    ],
+                                                                    "ORF1a": [
+                                                                      "T1322P"
+                                                                    ]
+                                                                  },
+                                                                  "labels": {
+                                                                    "aa": "ORF1a: T1322P",
+                                                                    "nt": "A4229C"
+                                                                  }
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "name": "NODE_0000024",
+                                                                    "node_attrs": {
+                                                                      "div": 40,
+                                                                      "descendant_pango": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "curated_lineage": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "Nucleotide substitutions on branch": {
+                                                                        "value": 9
+                                                                      }
+                                                                    },
+                                                                    "branch_attrs": {
+                                                                      "mutations": {
+                                                                        "nuc": [
+                                                                          "G569A",
+                                                                          "A10912G",
+                                                                          "G15109A",
+                                                                          "A15814G",
+                                                                          "T19648G",
+                                                                          "C19868T",
+                                                                          "C21646T",
+                                                                          "G26951A",
+                                                                          "A28338G"
+                                                                        ],
+                                                                        "N": [
+                                                                          "D22G"
+                                                                        ],
+                                                                        "ORF1a": [
+                                                                          "E102K"
+                                                                        ],
+                                                                        "ORF1ab": [
+                                                                          "V548I",
+                                                                          "I783V",
+                                                                          "L2061V",
+                                                                          "T2134I"
+                                                                        ],
+                                                                        "ORF9b": [
+                                                                          "I19V"
+                                                                        ]
+                                                                      },
+                                                                      "labels": {
+                                                                        "aa": "N: D22G; ORF1a: E102K; ORF1ab: V548I, I783V, L2061V, T2134I; ORF9b: I19V",
+                                                                        "nt": "G569A, A10912G, G15109A, A15814G, T19648G, C19868T, C21646T, G26951A, A28338G"
+                                                                      }
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "name": "hCoV-19/Slovenia/305580/2021|EPI_ISL_3453279|2021-07-05",
+                                                                        "node_attrs": {
+                                                                          "div": 41,
+                                                                          "Nextclade_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "sample_label": {
+                                                                            "value": "2021-07-05"
+                                                                          },
+                                                                          "Accession": {
+                                                                            "value": "EPI_ISL_3453279"
+                                                                          },
+                                                                          "Collection date": {
+                                                                            "value": "2021-07-05"
+                                                                          },
+                                                                          "descendant_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "curated_lineage": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "Nucleotide substitutions on branch": {
+                                                                            "value": 1
+                                                                          }
+                                                                        },
+                                                                        "branch_attrs": {
+                                                                          "mutations": {
+                                                                            "nuc": [
+                                                                              "T25502C"
+                                                                            ],
+                                                                            "ORF3a": [
+                                                                              "I37T"
+                                                                            ],
+                                                                            "ORF3c": [
+                                                                              "Y16H"
+                                                                            ]
+                                                                          },
+                                                                          "labels": {
+                                                                            "aa": "ORF3a: I37T",
+                                                                            "nt": "T25502C"
+                                                                          }
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "name": "hCoV-19/Slovenia/315389/2021|EPI_ISL_3503811|2021-07-23",
+                                                                        "node_attrs": {
+                                                                          "div": 41,
+                                                                          "Nextclade_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "sample_label": {
+                                                                            "value": "2021-07-23"
+                                                                          },
+                                                                          "Accession": {
+                                                                            "value": "EPI_ISL_3503811"
+                                                                          },
+                                                                          "Collection date": {
+                                                                            "value": "2021-07-23"
+                                                                          },
+                                                                          "descendant_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "curated_lineage": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "Nucleotide substitutions on branch": {
+                                                                            "value": 1
+                                                                          }
+                                                                        },
+                                                                        "branch_attrs": {
+                                                                          "mutations": {
+                                                                            "nuc": [
+                                                                              "A23063T",
+                                                                              "T28269-"
+                                                                            ],
+                                                                            "S": [
+                                                                              "N501Y"
+                                                                            ]
+                                                                          },
+                                                                          "labels": {
+                                                                            "aa": "S: N501Y",
+                                                                            "nt": "A23063T, T28269-"
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "NODE_0000025",
+                                                                    "node_attrs": {
+                                                                      "div": 37,
+                                                                      "descendant_pango": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "curated_lineage": {
+                                                                        "value": "B.1.149"
+                                                                      },
+                                                                      "Nucleotide substitutions on branch": {
+                                                                        "value": 6
+                                                                      }
+                                                                    },
+                                                                    "branch_attrs": {
+                                                                      "mutations": {
+                                                                        "nuc": [
+                                                                          "C15101T",
+                                                                          "A24425C",
+                                                                          "T25502C",
+                                                                          "A26739G",
+                                                                          "C28344T",
+                                                                          "T29733C"
+                                                                        ],
+                                                                        "M": [
+                                                                          "I73V"
+                                                                        ],
+                                                                        "N": [
+                                                                          "T24I"
+                                                                        ],
+                                                                        "ORF1ab": [
+                                                                          "A545V"
+                                                                        ],
+                                                                        "ORF3a": [
+                                                                          "I37T"
+                                                                        ],
+                                                                        "ORF3c": [
+                                                                          "Y16H"
+                                                                        ],
+                                                                        "S": [
+                                                                          "N955H"
+                                                                        ]
+                                                                      },
+                                                                      "labels": {
+                                                                        "aa": "M: I73V; N: T24I; ORF1ab: A545V; ORF3a: I37T; S: N955H",
+                                                                        "nt": "C15101T, A24425C, T25502C, A26739G, C28344T, T29733C"
+                                                                      }
+                                                                    },
+                                                                    "children": [
+                                                                      {
+                                                                        "name": "hCoV-19/Slovenia/311890/2021|EPI_ISL_3471360|2021-07-16",
+                                                                        "node_attrs": {
+                                                                          "div": 39,
+                                                                          "Nextclade_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "sample_label": {
+                                                                            "value": "2021-07-16 · EPI_ISL_3471360"
+                                                                          },
+                                                                          "Accession": {
+                                                                            "value": "EPI_ISL_3471360"
+                                                                          },
+                                                                          "Collection date": {
+                                                                            "value": "2021-07-16"
+                                                                          },
+                                                                          "descendant_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "curated_lineage": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "Nucleotide substitutions on branch": {
+                                                                            "value": 2
+                                                                          }
+                                                                        },
+                                                                        "branch_attrs": {
+                                                                          "mutations": {
+                                                                            "nuc": [
+                                                                              "C629T",
+                                                                              "T4657G"
+                                                                            ],
+                                                                            "ORF1a": [
+                                                                              "L122F"
+                                                                            ]
+                                                                          },
+                                                                          "labels": {
+                                                                            "aa": "ORF1a: L122F",
+                                                                            "nt": "C629T, T4657G"
+                                                                          }
+                                                                        }
+                                                                      },
+                                                                      {
+                                                                        "name": "NODE_0000026",
+                                                                        "node_attrs": {
+                                                                          "div": 39,
+                                                                          "descendant_pango": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "curated_lineage": {
+                                                                            "value": "B.1.149"
+                                                                          },
+                                                                          "Nucleotide substitutions on branch": {
+                                                                            "value": 2
+                                                                          }
+                                                                        },
+                                                                        "branch_attrs": {
+                                                                          "mutations": {
+                                                                            "nuc": [
+                                                                              "G19009T",
+                                                                              "T22618C"
+                                                                            ],
+                                                                            "ORF1ab": [
+                                                                              "D1848Y"
+                                                                            ]
+                                                                          },
+                                                                          "labels": {
+                                                                            "aa": "ORF1ab: D1848Y",
+                                                                            "nt": "G19009T, T22618C"
+                                                                          }
+                                                                        },
+                                                                        "children": [
+                                                                          {
+                                                                            "name": "hCoV-19/Slovenia/311890_1/2021|EPI_ISL_3504036|2021-07-16",
+                                                                            "node_attrs": {
+                                                                              "div": 51,
+                                                                              "Nextclade_pango": {
+                                                                                "value": "B.1.149"
+                                                                              },
+                                                                              "sample_label": {
+                                                                                "value": "2021-07-16 · EPI_ISL_3504036"
+                                                                              },
+                                                                              "Accession": {
+                                                                                "value": "EPI_ISL_3504036"
+                                                                              },
+                                                                              "Collection date": {
+                                                                                "value": "2021-07-16"
+                                                                              },
+                                                                              "descendant_pango": {
+                                                                                "value": "B.1.149"
+                                                                              },
+                                                                              "curated_lineage": {
+                                                                                "value": "B.1.149"
+                                                                              },
+                                                                              "Nucleotide substitutions on branch": {
+                                                                                "value": 12
+                                                                              }
+                                                                            },
+                                                                            "branch_attrs": {
+                                                                              "mutations": {
+                                                                                "nuc": [
+                                                                                  "C1878T",
+                                                                                  "C4229A",
+                                                                                  "T4741G",
+                                                                                  "C6402T",
+                                                                                  "T11083G",
+                                                                                  "T11758C",
+                                                                                  "T19648G",
+                                                                                  "T21058C",
+                                                                                  "G22104A",
+                                                                                  "G26754A",
+                                                                                  "T28269C",
+                                                                                  "G29742T"
+                                                                                ],
+                                                                                "M": [
+                                                                                  "G78S"
+                                                                                ],
+                                                                                "ORF1a": [
+                                                                                  "S538L",
+                                                                                  "P1322T",
+                                                                                  "P2046L",
+                                                                                  "F3606L"
+                                                                                ],
+                                                                                "ORF1ab": [
+                                                                                  "L2061V",
+                                                                                  "S2531P"
+                                                                                ],
+                                                                                "S": [
+                                                                                  "G181E"
+                                                                                ]
+                                                                              },
+                                                                              "labels": {
+                                                                                "aa": "M: G78S; ORF1a: S538L, P1322T, P2046L, F3606L; ORF1ab: L2061V, S2531P; S: G181E",
+                                                                                "nt": "C1878T, C4229A, T4741G, C6402T, T11083G, T11758C, T19648G, T21058C, G22104A, G26754A, T28269C, G29742T"
+                                                                              }
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "name": "NODE_0000027",
+                                                                            "node_attrs": {
+                                                                              "div": 47,
+                                                                              "descendant_pango": {
+                                                                                "value": "B.1.149"
+                                                                              },
+                                                                              "curated_lineage": {
+                                                                                "value": "B.1.149"
+                                                                              },
+                                                                              "Nucleotide substitutions on branch": {
+                                                                                "value": 8
+                                                                              }
+                                                                            },
+                                                                            "branch_attrs": {
+                                                                              "mutations": {
+                                                                                "nuc": [
+                                                                                  "C629T",
+                                                                                  "G6759T",
+                                                                                  "G10447A",
+                                                                                  "T12247C",
+                                                                                  "G12801A",
+                                                                                  "C15240T",
+                                                                                  "G15921A",
+                                                                                  "G17252A",
+                                                                                  "T28269-",
+                                                                                  "A29735-",
+                                                                                  "G29736-",
+                                                                                  "G29737-",
+                                                                                  "C29738-",
+                                                                                  "C29739-",
+                                                                                  "A29740-",
+                                                                                  "C29741-",
+                                                                                  "G29742-",
+                                                                                  "C29743-",
+                                                                                  "G29744-",
+                                                                                  "G29745-",
+                                                                                  "A29746-",
+                                                                                  "G29747-",
+                                                                                  "T29748-",
+                                                                                  "A29749-",
+                                                                                  "C29750-",
+                                                                                  "G29751-",
+                                                                                  "A29752-",
+                                                                                  "T29753-",
+                                                                                  "C29754-",
+                                                                                  "G29755-",
+                                                                                  "A29756-"
+                                                                                ],
+                                                                                "ORF1a": [
+                                                                                  "L122F",
+                                                                                  "C2165F",
+                                                                                  "R4179K"
+                                                                                ],
+                                                                                "ORF1ab": [
+                                                                                  "R1262H"
+                                                                                ]
+                                                                              },
+                                                                              "labels": {
+                                                                                "aa": "ORF1a: L122F, C2165F, R4179K; ORF1ab: R1262H",
+                                                                                "nt": "C629T, G6759T, G10447A, T12247C, G12801A, C15240T, G15921A, G17252A, T28269-, A29735-, G29736-, G29737-, C29738-, C29739-, A29740-, C29741-, G29742-, C29743-, G29744-, G29745-, A29746-, G29747-, T29748-, A29749-, C29750-, G29751-, A29752-, T29753-, C29754-, G29755-, A29756-"
+                                                                              }
+                                                                            },
+                                                                            "children": [
+                                                                              {
+                                                                                "name": "hCoV-19/Slovenia/294938/2021|EPI_ISL_3030145|2021-06-18",
+                                                                                "node_attrs": {
+                                                                                  "div": 52,
+                                                                                  "Nextclade_pango": {
+                                                                                    "value": "B.1.149"
+                                                                                  },
+                                                                                  "sample_label": {
+                                                                                    "value": "2021-06-18"
+                                                                                  },
+                                                                                  "Accession": {
+                                                                                    "value": "EPI_ISL_3030145"
+                                                                                  },
+                                                                                  "Collection date": {
+                                                                                    "value": "2021-06-18"
+                                                                                  },
+                                                                                  "descendant_pango": {
+                                                                                    "value": "B.1.149"
+                                                                                  },
+                                                                                  "curated_lineage": {
+                                                                                    "value": "B.1.149"
+                                                                                  },
+                                                                                  "Nucleotide substitutions on branch": {
+                                                                                    "value": 5
+                                                                                  }
+                                                                                },
+                                                                                "branch_attrs": {
+                                                                                  "mutations": {
+                                                                                    "nuc": [
+                                                                                      "C15120T",
+                                                                                      "C24425A",
+                                                                                      "C25502T",
+                                                                                      "G26739A",
+                                                                                      "T28344C",
+                                                                                      "G29757-",
+                                                                                      "T29758-"
+                                                                                    ],
+                                                                                    "M": [
+                                                                                      "V73I"
+                                                                                    ],
+                                                                                    "N": [
+                                                                                      "I24T"
+                                                                                    ],
+                                                                                    "ORF3a": [
+                                                                                      "T37I"
+                                                                                    ],
+                                                                                    "ORF3c": [
+                                                                                      "H16Y"
+                                                                                    ],
+                                                                                    "S": [
+                                                                                      "H955N"
+                                                                                    ]
+                                                                                  },
+                                                                                  "labels": {
+                                                                                    "aa": "M: V73I; N: I24T; ORF3a: T37I; S: H955N",
+                                                                                    "nt": "C15120T, C24425A, C25502T, G26739A, T28344C, G29757-, T29758-"
+                                                                                  }
+                                                                                }
+                                                                              },
+                                                                              {
+                                                                                "name": "hCoV-19/Slovenia/322608/2021|EPI_ISL_4251611|2021-08-06",
+                                                                                "node_attrs": {
+                                                                                  "div": 57,
+                                                                                  "Nextclade_pango": {
+                                                                                    "value": "B.1.149"
+                                                                                  },
+                                                                                  "sample_label": {
+                                                                                    "value": "2021-08-06"
+                                                                                  },
+                                                                                  "Accession": {
+                                                                                    "value": "EPI_ISL_4251611"
+                                                                                  },
+                                                                                  "Collection date": {
+                                                                                    "value": "2021-08-06"
+                                                                                  },
+                                                                                  "descendant_pango": {
+                                                                                    "value": "B.1.149"
+                                                                                  },
+                                                                                  "curated_lineage": {
+                                                                                    "value": "B.1.149"
+                                                                                  },
+                                                                                  "Nucleotide substitutions on branch": {
+                                                                                    "value": 10
+                                                                                  }
+                                                                                },
+                                                                                "branch_attrs": {
+                                                                                  "mutations": {
+                                                                                    "nuc": [
+                                                                                      "C4815T",
+                                                                                      "C7851T",
+                                                                                      "C8394T",
+                                                                                      "T10666C",
+                                                                                      "C12525T",
+                                                                                      "C19961T",
+                                                                                      "T22917G",
+                                                                                      "G25424C",
+                                                                                      "G26020A",
+                                                                                      "A29110G",
+                                                                                      "C29733-",
+                                                                                      "G29734-"
+                                                                                    ],
+                                                                                    "ORF1a": [
+                                                                                      "S1517F",
+                                                                                      "A2529V",
+                                                                                      "A2710V",
+                                                                                      "T4087I"
+                                                                                    ],
+                                                                                    "ORF1ab": [
+                                                                                      "T2165M"
+                                                                                    ],
+                                                                                    "ORF3a": [
+                                                                                      "G11A",
+                                                                                      "D210N"
+                                                                                    ],
+                                                                                    "S": [
+                                                                                      "L452R"
+                                                                                    ]
+                                                                                  },
+                                                                                  "labels": {
+                                                                                    "aa": "ORF1a: S1517F, A2529V, A2710V, T4087I; ORF1ab: T2165M; ORF3a: G11A, D210N; S: L452R",
+                                                                                    "nt": "C4815T, C7851T, C8394T, T10666C, C12525T, C19961T, T22917G, G25424C, G26020A, A29110G, C29733-, G29734-"
+                                                                                  }
+                                                                                }
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

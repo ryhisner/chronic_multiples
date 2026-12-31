@@ -1,0 +1,2269 @@
+{
+  "version": "v2",
+  "meta": {
+    "title": "B.1.526 — nucleotide substitutions",
+    "updated": "2026-12-30",
+    "display_defaults": {
+      "layout": "rect",
+      "distance_measure": "div",
+      "branch_label": "aa",
+      "sidebar": "closed",
+      "color_by": "curated_lineage",
+      "tip_label": "sample_label"
+    },
+    "genome_annotations": {
+      "nuc": {
+        "end": 29903,
+        "start": 1,
+        "strand": "+",
+        "type": "##sequence-region pragma",
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff"
+      },
+      "E": {
+        "end": 26472,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 26245,
+        "strand": "+",
+        "type": "gene"
+      },
+      "M": {
+        "end": 27191,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 26523,
+        "strand": "+",
+        "type": "gene"
+      },
+      "N": {
+        "end": 29533,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 28274,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF1a": {
+        "end": 13483,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 266,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF1ab": {
+        "end": 21555,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 13468,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF3a": {
+        "end": 26220,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 25393,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF3c": {
+        "end": 25582,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 25457,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF6": {
+        "end": 27387,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27202,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF7a": {
+        "end": 27759,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27394,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF7b": {
+        "end": 27887,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27756,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF8": {
+        "end": 28259,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 27894,
+        "strand": "+",
+        "type": "gene"
+      },
+      "ORF9b": {
+        "end": 28577,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 28284,
+        "strand": "+",
+        "type": "gene"
+      },
+      "S": {
+        "end": 25384,
+        "seqid": "SARS_CoV_2_reference_GFF_Usher_converted_for_Augur.gff",
+        "start": 21563,
+        "strand": "+",
+        "type": "gene"
+      }
+    },
+    "colorings": [
+      {
+        "key": "gt",
+        "title": "Genotype",
+        "type": "categorical"
+      },
+      {
+        "key": "Nextclade_pango",
+        "title": "Pango lineage",
+        "type": "categorical"
+      },
+      {
+        "key": "descendant_pango",
+        "title": "Pango lineages among descendant tips",
+        "type": "categorical",
+        "scale": [
+          [
+            "B",
+            "#0072B2"
+          ],
+          [
+            "B.1",
+            "#D55E00"
+          ],
+          [
+            "B.1.526",
+            "#007F86"
+          ],
+          [
+            "Multiple lineages",
+            "#7845A5"
+          ]
+        ]
+      },
+      {
+        "key": "curated_lineage",
+        "title": "Pango lineage (curated)",
+        "type": "categorical",
+        "scale": [
+          [
+            "B",
+            "#0072B2"
+          ],
+          [
+            "B.1",
+            "#D55E00"
+          ],
+          [
+            "B.1.526",
+            "#007F86"
+          ]
+        ]
+      }
+    ],
+    "filters": [
+      "Nextclade_pango"
+    ],
+    "panels": [
+      "tree",
+      "entropy"
+    ],
+    "description": "Branch lengths count nucleotide substitutions. Displayed deletions do not add to the nucleotide distance.\n\nThis tree includes all 31 dated samples and three reference sequences. B is the root. Nextclade assigned all 31 samples to B.1.526. Sample names retain the original FASTA headers. Tips with the same collection date also display their accession IDs.\n\nORF1a and ORF7a deletions were treated as missing data before tree inference. Substitutions in both genes and spike deletions were retained. Terminal gaps and ambiguous bases were treated as missing. A four-base noncoding insertion is recorded on the 2021-05-17 tip and does not contribute to branch lengths.\n\nIQ-TREE 3 inferred a maximum-likelihood topology under GTR. UShER mapped nucleotide substitutions. Equally parsimonious changes were placed closer to the tips where possible. Internal branches without changes were collapsed. Shared spike deletions resolved ties without changing any split supported by substitutions."
+  },
+  "tree": {
+    "name": "NODE_0000000",
+    "node_attrs": {
+      "div": 0,
+      "descendant_pango": {
+        "value": "Multiple lineages"
+      },
+      "curated_lineage": {
+        "value": "B"
+      }
+    },
+    "branch_attrs": {
+      "mutations": {}
+    },
+    "children": [
+      {
+        "name": "B",
+        "node_attrs": {
+          "div": 0,
+          "Nextclade_pango": {
+            "value": "B"
+          },
+          "sample_label": {
+            "value": "B"
+          },
+          "descendant_pango": {
+            "value": "B"
+          },
+          "curated_lineage": {
+            "value": "B"
+          },
+          "Nucleotide substitutions on branch": {
+            "value": 0
+          }
+        },
+        "branch_attrs": {
+          "mutations": {}
+        }
+      },
+      {
+        "name": "NODE_0000001",
+        "node_attrs": {
+          "div": 4,
+          "descendant_pango": {
+            "value": "Multiple lineages"
+          },
+          "curated_lineage": {
+            "value": "B.1"
+          },
+          "Nucleotide substitutions on branch": {
+            "value": 4
+          }
+        },
+        "branch_attrs": {
+          "mutations": {
+            "nuc": [
+              "C241T",
+              "C3037T",
+              "C14408T",
+              "A23403G"
+            ],
+            "ORF1ab": [
+              "P314L"
+            ],
+            "S": [
+              "D614G"
+            ]
+          },
+          "labels": {
+            "aa": "ORF1ab: P314L; S: D614G",
+            "nt": "C241T, C3037T, C14408T, A23403G"
+          }
+        },
+        "children": [
+          {
+            "name": "B.1",
+            "node_attrs": {
+              "div": 4,
+              "Nextclade_pango": {
+                "value": "B.1"
+              },
+              "sample_label": {
+                "value": "B.1"
+              },
+              "descendant_pango": {
+                "value": "B.1"
+              },
+              "curated_lineage": {
+                "value": "B.1"
+              },
+              "Nucleotide substitutions on branch": {
+                "value": 0
+              }
+            },
+            "branch_attrs": {
+              "mutations": {}
+            }
+          },
+          {
+            "name": "NODE_0000002",
+            "node_attrs": {
+              "div": 14,
+              "descendant_pango": {
+                "value": "B.1.526"
+              },
+              "curated_lineage": {
+                "value": "B.1.526"
+              },
+              "Nucleotide substitutions on branch": {
+                "value": 10
+              }
+            },
+            "branch_attrs": {
+              "mutations": {
+                "nuc": [
+                  "C1059T",
+                  "T9867C",
+                  "A16500C",
+                  "A20262G",
+                  "C21575T",
+                  "C21846T",
+                  "A22320G",
+                  "C25517T",
+                  "G25563T",
+                  "C27925T",
+                  "A28271-"
+                ],
+                "ORF1a": [
+                  "T265I",
+                  "L3201P"
+                ],
+                "ORF1ab": [
+                  "Q1011H"
+                ],
+                "ORF3a": [
+                  "P42L",
+                  "Q57H"
+                ],
+                "ORF3c": [
+                  "L21F",
+                  "R36I"
+                ],
+                "ORF8": [
+                  "T11I"
+                ],
+                "S": [
+                  "L5F",
+                  "T95I",
+                  "D253G"
+                ]
+              },
+              "labels": {
+                "aa": "ORF1a: T265I, L3201P; ORF1ab: Q1011H; ORF3a: P42L, Q57H; ORF8: T11I; S: L5F, T95I, D253G",
+                "nt": "C1059T, T9867C, A16500C, A20262G, C21575T, C21846T, A22320G, C25517T, G25563T, C27925T, A28271-"
+              }
+            },
+            "children": [
+              {
+                "name": "B.1.526",
+                "node_attrs": {
+                  "div": 14,
+                  "Nextclade_pango": {
+                    "value": "B.1.526"
+                  },
+                  "sample_label": {
+                    "value": "B.1.526"
+                  },
+                  "descendant_pango": {
+                    "value": "B.1.526"
+                  },
+                  "curated_lineage": {
+                    "value": "B.1.526"
+                  },
+                  "Nucleotide substitutions on branch": {
+                    "value": 0
+                  }
+                },
+                "branch_attrs": {
+                  "mutations": {}
+                }
+              },
+              {
+                "name": "NODE_0000003",
+                "node_attrs": {
+                  "div": 20,
+                  "descendant_pango": {
+                    "value": "B.1.526"
+                  },
+                  "curated_lineage": {
+                    "value": "B.1.526"
+                  },
+                  "Nucleotide substitutions on branch": {
+                    "value": 6
+                  }
+                },
+                "branch_attrs": {
+                  "mutations": {
+                    "nuc": [
+                      "C17550T",
+                      "G23012A",
+                      "C23664T",
+                      "C28869T",
+                      "G28975A",
+                      "C29171T"
+                    ],
+                    "N": [
+                      "P199L",
+                      "M234I",
+                      "H300Y"
+                    ],
+                    "S": [
+                      "E484K",
+                      "A701V"
+                    ]
+                  },
+                  "labels": {
+                    "aa": "N: P199L, M234I, H300Y; S: E484K, A701V",
+                    "nt": "C17550T, G23012A, C23664T, C28869T, G28975A, C29171T"
+                  }
+                },
+                "children": [
+                  {
+                    "name": "hCoV-19/USA/NY-PRL-2021_02_22_00M14/2021|EPI_ISL_1098394|2021-02-20",
+                    "node_attrs": {
+                      "div": 21,
+                      "Nextclade_pango": {
+                        "value": "B.1.526"
+                      },
+                      "sample_label": {
+                        "value": "2021-02-20"
+                      },
+                      "Accession": {
+                        "value": "EPI_ISL_1098394"
+                      },
+                      "Collection date": {
+                        "value": "2021-02-20"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 1
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "C335T"
+                        ],
+                        "ORF1a": [
+                          "R24C"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "ORF1a: R24C",
+                        "nt": "C335T"
+                      }
+                    }
+                  },
+                  {
+                    "name": "hCoV-19/USA/NY-PRL-2021_03_11_00K07/2021|EPI_ISL_1307218|2021-03-09",
+                    "node_attrs": {
+                      "div": 21,
+                      "Nextclade_pango": {
+                        "value": "B.1.526"
+                      },
+                      "sample_label": {
+                        "value": "2021-03-09"
+                      },
+                      "Accession": {
+                        "value": "EPI_ISL_1307218"
+                      },
+                      "Collection date": {
+                        "value": "2021-03-09"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 1
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "C25614T"
+                        ]
+                      },
+                      "labels": {
+                        "nt": "C25614T"
+                      }
+                    }
+                  },
+                  {
+                    "name": "hCoV-19/USA/NY-PRL-2021_03_12_00F03/2021|EPI_ISL_1307400|2021-03-10",
+                    "node_attrs": {
+                      "div": 20,
+                      "Nextclade_pango": {
+                        "value": "B.1.526"
+                      },
+                      "sample_label": {
+                        "value": "2021-03-10 · EPI_ISL_1307400"
+                      },
+                      "Accession": {
+                        "value": "EPI_ISL_1307400"
+                      },
+                      "Collection date": {
+                        "value": "2021-03-10"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 0
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {}
+                    }
+                  },
+                  {
+                    "name": "hCoV-19/USA/NY-CDC-QDX22946019/2021|EPI_ISL_4985598|2021-03-10",
+                    "node_attrs": {
+                      "div": 20,
+                      "Nextclade_pango": {
+                        "value": "B.1.526"
+                      },
+                      "sample_label": {
+                        "value": "2021-03-10 · EPI_ISL_4985598"
+                      },
+                      "Accession": {
+                        "value": "EPI_ISL_4985598"
+                      },
+                      "Collection date": {
+                        "value": "2021-03-10"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 0
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {}
+                    }
+                  },
+                  {
+                    "name": "hCoV-19/USA/IN-CDC-LC0045859/2021|EPI_ISL_4373793|2021-04-08",
+                    "node_attrs": {
+                      "div": 23,
+                      "Nextclade_pango": {
+                        "value": "B.1.526"
+                      },
+                      "sample_label": {
+                        "value": "2021-04-08"
+                      },
+                      "Accession": {
+                        "value": "EPI_ISL_4373793"
+                      },
+                      "Collection date": {
+                        "value": "2021-04-08"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 3
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "C2062T",
+                          "C16469T",
+                          "T24490C"
+                        ],
+                        "ORF1ab": [
+                          "P1001L"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "ORF1ab: P1001L",
+                        "nt": "C2062T, C16469T, T24490C"
+                      }
+                    }
+                  },
+                  {
+                    "name": "hCoV-19/USA/NY-CDC-ASC210054326/2021|EPI_ISL_4362295|2021-04-09",
+                    "node_attrs": {
+                      "div": 22,
+                      "Nextclade_pango": {
+                        "value": "B.1.526"
+                      },
+                      "sample_label": {
+                        "value": "2021-04-09 · EPI_ISL_4362295"
+                      },
+                      "Accession": {
+                        "value": "EPI_ISL_4362295"
+                      },
+                      "Collection date": {
+                        "value": "2021-04-09"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 2
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "A11860T",
+                          "G29395T"
+                        ],
+                        "N": [
+                          "K374N"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "N: K374N",
+                        "nt": "A11860T, G29395T"
+                      }
+                    }
+                  },
+                  {
+                    "name": "hCoV-19/USA/NY-CDC-QDX22725226/2021|EPI_ISL_4985341|2021-04-10",
+                    "node_attrs": {
+                      "div": 20,
+                      "Nextclade_pango": {
+                        "value": "B.1.526"
+                      },
+                      "sample_label": {
+                        "value": "2021-04-10"
+                      },
+                      "Accession": {
+                        "value": "EPI_ISL_4985341"
+                      },
+                      "Collection date": {
+                        "value": "2021-04-10"
+                      },
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 0
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {}
+                    }
+                  },
+                  {
+                    "name": "NODE_0000004",
+                    "node_attrs": {
+                      "div": 21,
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 1
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "G8027A"
+                        ],
+                        "ORF1a": [
+                          "V2588I"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "ORF1a: V2588I",
+                        "nt": "G8027A"
+                      }
+                    },
+                    "children": [
+                      {
+                        "name": "hCoV-19/USA/VA-CDC-LC0036916/2021|EPI_ISL_4378204|2021-03-28",
+                        "node_attrs": {
+                          "div": 22,
+                          "Nextclade_pango": {
+                            "value": "B.1.526"
+                          },
+                          "sample_label": {
+                            "value": "2021-03-28"
+                          },
+                          "Accession": {
+                            "value": "EPI_ISL_4378204"
+                          },
+                          "Collection date": {
+                            "value": "2021-03-28"
+                          },
+                          "descendant_pango": {
+                            "value": "B.1.526"
+                          },
+                          "curated_lineage": {
+                            "value": "B.1.526"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 1
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "C4582T"
+                            ]
+                          },
+                          "labels": {
+                            "nt": "C4582T"
+                          }
+                        }
+                      },
+                      {
+                        "name": "hCoV-19/USA/VA-CDC-LC0043165/2021|EPI_ISL_4376862|2021-04-09",
+                        "node_attrs": {
+                          "div": 22,
+                          "Nextclade_pango": {
+                            "value": "B.1.526"
+                          },
+                          "sample_label": {
+                            "value": "2021-04-09 · EPI_ISL_4376862"
+                          },
+                          "Accession": {
+                            "value": "EPI_ISL_4376862"
+                          },
+                          "Collection date": {
+                            "value": "2021-04-09"
+                          },
+                          "descendant_pango": {
+                            "value": "B.1.526"
+                          },
+                          "curated_lineage": {
+                            "value": "B.1.526"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 1
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "A7399G"
+                            ]
+                          },
+                          "labels": {
+                            "nt": "A7399G"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "NODE_0000005",
+                    "node_attrs": {
+                      "div": 21,
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 1
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "G27566A"
+                        ],
+                        "ORF7a": [
+                          "C58Y"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "ORF7a: C58Y",
+                        "nt": "G27566A"
+                      }
+                    },
+                    "children": [
+                      {
+                        "name": "hCoV-19/USA/NY-PRL-2021_02_26_01J16/2021|EPI_ISL_1172333|2021-02-24",
+                        "node_attrs": {
+                          "div": 24,
+                          "Nextclade_pango": {
+                            "value": "B.1.526"
+                          },
+                          "sample_label": {
+                            "value": "2021-02-24"
+                          },
+                          "Accession": {
+                            "value": "EPI_ISL_1172333"
+                          },
+                          "Collection date": {
+                            "value": "2021-02-24"
+                          },
+                          "descendant_pango": {
+                            "value": "B.1.526"
+                          },
+                          "curated_lineage": {
+                            "value": "B.1.526"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 3
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "C12439T",
+                              "G26526T",
+                              "C29769T"
+                            ],
+                            "M": [
+                              "A2S"
+                            ]
+                          },
+                          "labels": {
+                            "aa": "M: A2S",
+                            "nt": "C12439T, G26526T, C29769T"
+                          }
+                        }
+                      },
+                      {
+                        "name": "NODE_0000006",
+                        "node_attrs": {
+                          "div": 22,
+                          "descendant_pango": {
+                            "value": "B.1.526"
+                          },
+                          "curated_lineage": {
+                            "value": "B.1.526"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 1
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "C29580T"
+                            ]
+                          },
+                          "labels": {
+                            "nt": "C29580T"
+                          }
+                        },
+                        "children": [
+                          {
+                            "name": "hCoV-19/USA/NY-PRL-2021_03_05_00A01/2021|EPI_ISL_1173046|2021-03-04",
+                            "node_attrs": {
+                              "div": 22,
+                              "Nextclade_pango": {
+                                "value": "B.1.526"
+                              },
+                              "sample_label": {
+                                "value": "2021-03-04"
+                              },
+                              "Accession": {
+                                "value": "EPI_ISL_1173046"
+                              },
+                              "Collection date": {
+                                "value": "2021-03-04"
+                              },
+                              "descendant_pango": {
+                                "value": "B.1.526"
+                              },
+                              "curated_lineage": {
+                                "value": "B.1.526"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 0
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {}
+                            }
+                          },
+                          {
+                            "name": "NODE_0000007",
+                            "node_attrs": {
+                              "div": 23,
+                              "descendant_pango": {
+                                "value": "B.1.526"
+                              },
+                              "curated_lineage": {
+                                "value": "B.1.526"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 1
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "G26763T"
+                                ],
+                                "M": [
+                                  "A81S"
+                                ]
+                              },
+                              "labels": {
+                                "aa": "M: A81S",
+                                "nt": "G26763T"
+                              }
+                            },
+                            "children": [
+                              {
+                                "name": "hCoV-19/USA/NY-IVY-ZZX9KY12/2021|EPI_ISL_2534334|2021-04-24",
+                                "node_attrs": {
+                                  "div": 24,
+                                  "Nextclade_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "sample_label": {
+                                    "value": "2021-04-24"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_2534334"
+                                  },
+                                  "Collection date": {
+                                    "value": "2021-04-24"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 1
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "G7393T"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "nt": "G7393T"
+                                  }
+                                }
+                              },
+                              {
+                                "name": "NODE_0000008",
+                                "node_attrs": {
+                                  "div": 24,
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 1
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "C28744T"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "nt": "C28744T"
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "name": "hCoV-19/USA/NY-CDC-ASC210030187/2021|EPI_ISL_4362866|2021-04-22",
+                                    "node_attrs": {
+                                      "div": 25,
+                                      "Nextclade_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "sample_label": {
+                                        "value": "2021-04-22 · EPI_ISL_4362866"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_4362866"
+                                      },
+                                      "Collection date": {
+                                        "value": "2021-04-22"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "B.1.526"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 1
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "C29253T"
+                                        ],
+                                        "N": [
+                                          "S327L"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "aa": "N: S327L",
+                                        "nt": "C29253T"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "name": "hCoV-19/USA/NY-CDC-ASC210030191/2021|EPI_ISL_4365352|2021-04-22",
+                                    "node_attrs": {
+                                      "div": 24,
+                                      "Nextclade_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "sample_label": {
+                                        "value": "2021-04-22 · EPI_ISL_4365352"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_4365352"
+                                      },
+                                      "Collection date": {
+                                        "value": "2021-04-22"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "B.1.526"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 0
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {}
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "NODE_0000009",
+                    "node_attrs": {
+                      "div": 22,
+                      "descendant_pango": {
+                        "value": "B.1.526"
+                      },
+                      "curated_lineage": {
+                        "value": "B.1.526"
+                      },
+                      "Nucleotide substitutions on branch": {
+                        "value": 2
+                      }
+                    },
+                    "branch_attrs": {
+                      "mutations": {
+                        "nuc": [
+                          "G25681A",
+                          "T29832C"
+                        ],
+                        "ORF3a": [
+                          "V97I"
+                        ]
+                      },
+                      "labels": {
+                        "aa": "ORF3a: V97I",
+                        "nt": "G25681A, T29832C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "name": "NODE_0000010",
+                        "node_attrs": {
+                          "div": 24,
+                          "descendant_pango": {
+                            "value": "B.1.526"
+                          },
+                          "curated_lineage": {
+                            "value": "B.1.526"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 2
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "C2662T",
+                              "C4234T"
+                            ]
+                          },
+                          "labels": {
+                            "nt": "C2662T, C4234T"
+                          }
+                        },
+                        "children": [
+                          {
+                            "name": "hCoV-19/USA/NY-MSK-2345/2021|EPI_ISL_12174736|2021-06-21",
+                            "node_attrs": {
+                              "div": 25,
+                              "Nextclade_pango": {
+                                "value": "B.1.526"
+                              },
+                              "sample_label": {
+                                "value": "2021-06-21"
+                              },
+                              "Accession": {
+                                "value": "EPI_ISL_12174736"
+                              },
+                              "Collection date": {
+                                "value": "2021-06-21"
+                              },
+                              "descendant_pango": {
+                                "value": "B.1.526"
+                              },
+                              "curated_lineage": {
+                                "value": "B.1.526"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 1
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "A5181C",
+                                  "T21992-",
+                                  "A21993-",
+                                  "T21994-"
+                                ],
+                                "ORF1a": [
+                                  "D1639A"
+                                ],
+                                "S": [
+                                  "Y144-"
+                                ]
+                              },
+                              "labels": {
+                                "aa": "ORF1a: D1639A; S: Y144-",
+                                "nt": "A5181C, T21992-, A21993-, T21994-"
+                              }
+                            }
+                          },
+                          {
+                            "name": "NODE_0000011",
+                            "node_attrs": {
+                              "div": 29,
+                              "descendant_pango": {
+                                "value": "B.1.526"
+                              },
+                              "curated_lineage": {
+                                "value": "B.1.526"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 5
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "C4230T",
+                                  "C5178T",
+                                  "T21765-",
+                                  "A21766-",
+                                  "C21767-",
+                                  "A21768-",
+                                  "T21769-",
+                                  "G21770-",
+                                  "C23577T",
+                                  "A26030G",
+                                  "C27673T"
+                                ],
+                                "ORF1a": [
+                                  "T1322I",
+                                  "T1638I"
+                                ],
+                                "ORF3a": [
+                                  "Q213R"
+                                ],
+                                "ORF7a": [
+                                  "Q94*"
+                                ],
+                                "S": [
+                                  "H69-",
+                                  "V70-",
+                                  "A672V"
+                                ]
+                              },
+                              "labels": {
+                                "aa": "ORF1a: T1322I, T1638I; ORF3a: Q213R; ORF7a: Q94*; S: H69-, V70-, A672V",
+                                "nt": "C4230T, C5178T, T21765-, A21766-, C21767-, A21768-, T21769-, G21770-, C23577T, A26030G, C27673T"
+                              }
+                            },
+                            "children": [
+                              {
+                                "name": "hCoV-19/USA/NY-3488/2021|EPI_ISL_12150077|2021-12-13",
+                                "node_attrs": {
+                                  "div": 34,
+                                  "Nextclade_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "sample_label": {
+                                    "value": "2021-12-13"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_12150077"
+                                  },
+                                  "Collection date": {
+                                    "value": "2021-12-13"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 5
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "A294C",
+                                      "T345A",
+                                      "G569A",
+                                      "G12761T",
+                                      "A12762G",
+                                      "T21992-",
+                                      "A21993-",
+                                      "T21994-"
+                                    ],
+                                    "ORF1a": [
+                                      "E10A",
+                                      "L27H",
+                                      "E102K",
+                                      "D4166C"
+                                    ],
+                                    "S": [
+                                      "Y144-"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "ORF1a: E10A, L27H, E102K, D4166C; S: Y144-",
+                                    "nt": "A294C, T345A, G569A, G12761T, A12762G, T21992-, A21993-, T21994-"
+                                  }
+                                }
+                              },
+                              {
+                                "name": "NODE_0000012",
+                                "node_attrs": {
+                                  "div": 31,
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 2
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "G521T",
+                                      "C2226T"
+                                    ],
+                                    "ORF1a": [
+                                      "V86F",
+                                      "T654I"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "ORF1a: V86F, T654I",
+                                    "nt": "G521T, C2226T"
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "name": "hCoV-19/USA/NY-3321/2021|EPI_ISL_12155759|2021-11-22",
+                                    "node_attrs": {
+                                      "div": 37,
+                                      "Nextclade_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "sample_label": {
+                                        "value": "2021-11-22"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_12155759"
+                                      },
+                                      "Collection date": {
+                                        "value": "2021-11-22"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "B.1.526"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 6
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "C2773T",
+                                          "C6402T",
+                                          "G6443T",
+                                          "T22917G",
+                                          "C22995A",
+                                          "A23012G"
+                                        ],
+                                        "ORF1a": [
+                                          "P2046L",
+                                          "D2060Y"
+                                        ],
+                                        "S": [
+                                          "L452R",
+                                          "T478K",
+                                          "K484E"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "aa": "ORF1a: P2046L, D2060Y; S: L452R, T478K, K484E",
+                                        "nt": "C2773T, C6402T, G6443T, T22917G, C22995A, A23012G"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "name": "NODE_0000013",
+                                    "node_attrs": {
+                                      "div": 34,
+                                      "descendant_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "B.1.526"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 3
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "T2662C",
+                                          "T4234C",
+                                          "G12758A"
+                                        ],
+                                        "ORF1a": [
+                                          "D4165N"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "aa": "ORF1a: D4165N",
+                                        "nt": "T2662C, T4234C, G12758A"
+                                      }
+                                    },
+                                    "children": [
+                                      {
+                                        "name": "hCoV-19/USA/NY-3301/2021|EPI_ISL_12150259|2021-11-11",
+                                        "node_attrs": {
+                                          "div": 35,
+                                          "Nextclade_pango": {
+                                            "value": "B.1.526"
+                                          },
+                                          "sample_label": {
+                                            "value": "2021-11-11"
+                                          },
+                                          "Accession": {
+                                            "value": "EPI_ISL_12150259"
+                                          },
+                                          "Collection date": {
+                                            "value": "2021-11-11"
+                                          },
+                                          "descendant_pango": {
+                                            "value": "B.1.526"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "B.1.526"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 1
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {
+                                            "nuc": [
+                                              "T27673C"
+                                            ],
+                                            "ORF7a": [
+                                              "*94Q"
+                                            ]
+                                          },
+                                          "labels": {
+                                            "aa": "ORF7a: *94Q",
+                                            "nt": "T27673C"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "name": "NODE_0000014",
+                                        "node_attrs": {
+                                          "div": 36,
+                                          "descendant_pango": {
+                                            "value": "B.1.526"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "B.1.526"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 2
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {
+                                            "nuc": [
+                                              "G23580C",
+                                              "C23613T"
+                                            ],
+                                            "S": [
+                                              "S673T",
+                                              "A684V"
+                                            ]
+                                          },
+                                          "labels": {
+                                            "aa": "S: S673T, A684V",
+                                            "nt": "G23580C, C23613T"
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "name": "hCoV-19/USA/NY-3412/2021|EPI_ISL_12150361|2021-12-05",
+                                            "node_attrs": {
+                                              "div": 39,
+                                              "Nextclade_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "sample_label": {
+                                                "value": "2021-12-05"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_12150361"
+                                              },
+                                              "Collection date": {
+                                                "value": "2021-12-05"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.526"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 3
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "T11278C",
+                                                  "C16915T",
+                                                  "C24642T"
+                                                ],
+                                                "S": [
+                                                  "T1027I"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "S: T1027I",
+                                                "nt": "T11278C, C16915T, C24642T"
+                                              }
+                                            }
+                                          },
+                                          {
+                                            "name": "hCoV-19/USA/NY-3627/2021|EPI_ISL_12150484|2021-12-20",
+                                            "node_attrs": {
+                                              "div": 40,
+                                              "Nextclade_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "sample_label": {
+                                                "value": "2021-12-20"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_12150484"
+                                              },
+                                              "Collection date": {
+                                                "value": "2021-12-20"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.526"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 4
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "G18910T",
+                                                  "A23814C",
+                                                  "G25650A",
+                                                  "A29487G"
+                                                ],
+                                                "N": [
+                                                  "K405R"
+                                                ],
+                                                "ORF1ab": [
+                                                  "D1815Y"
+                                                ],
+                                                "S": [
+                                                  "N751T"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "N: K405R; ORF1ab: D1815Y; S: N751T",
+                                                "nt": "G18910T, A23814C, G25650A, A29487G"
+                                              }
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "NODE_0000015",
+                        "node_attrs": {
+                          "div": 23,
+                          "descendant_pango": {
+                            "value": "B.1.526"
+                          },
+                          "curated_lineage": {
+                            "value": "B.1.526"
+                          },
+                          "Nucleotide substitutions on branch": {
+                            "value": 1
+                          }
+                        },
+                        "branch_attrs": {
+                          "mutations": {
+                            "nuc": [
+                              "C27532T"
+                            ],
+                            "ORF7a": [
+                              "H47Y"
+                            ]
+                          },
+                          "labels": {
+                            "aa": "ORF7a: H47Y",
+                            "nt": "C27532T"
+                          }
+                        },
+                        "children": [
+                          {
+                            "name": "hCoV-19/USA/NY-MSK-1705/2021|EPI_ISL_12175203|2021-05-10",
+                            "node_attrs": {
+                              "div": 23,
+                              "Nextclade_pango": {
+                                "value": "B.1.526"
+                              },
+                              "sample_label": {
+                                "value": "2021-05-10"
+                              },
+                              "Accession": {
+                                "value": "EPI_ISL_12175203"
+                              },
+                              "Collection date": {
+                                "value": "2021-05-10"
+                              },
+                              "descendant_pango": {
+                                "value": "B.1.526"
+                              },
+                              "curated_lineage": {
+                                "value": "B.1.526"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 0
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {}
+                            }
+                          },
+                          {
+                            "name": "NODE_0000016",
+                            "node_attrs": {
+                              "div": 24,
+                              "descendant_pango": {
+                                "value": "B.1.526"
+                              },
+                              "curated_lineage": {
+                                "value": "B.1.526"
+                              },
+                              "Nucleotide substitutions on branch": {
+                                "value": 1
+                              }
+                            },
+                            "branch_attrs": {
+                              "mutations": {
+                                "nuc": [
+                                  "A5177G"
+                                ],
+                                "ORF1a": [
+                                  "T1638A"
+                                ]
+                              },
+                              "labels": {
+                                "aa": "ORF1a: T1638A",
+                                "nt": "A5177G"
+                              }
+                            },
+                            "children": [
+                              {
+                                "name": "hCoV-19/USA/NY-MSK-1524/2021|EPI_ISL_12175024|2021-05-05",
+                                "node_attrs": {
+                                  "div": 25,
+                                  "Nextclade_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "sample_label": {
+                                    "value": "2021-05-05"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_12175024"
+                                  },
+                                  "Collection date": {
+                                    "value": "2021-05-05"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 1
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "G22661T"
+                                    ],
+                                    "S": [
+                                      "V367F"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "S: V367F",
+                                    "nt": "G22661T"
+                                  }
+                                }
+                              },
+                              {
+                                "name": "hCoV-19/USA/NY-MSK-3002/2021|EPI_ISL_12171674|2021-05-17",
+                                "node_attrs": {
+                                  "div": 27,
+                                  "Nextclade_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "sample_label": {
+                                    "value": "2021-05-17"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_12171674"
+                                  },
+                                  "Collection date": {
+                                    "value": "2021-05-17"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Coverage note": {
+                                    "value": "An incomplete codon at spike residue 253 is excluded from the amino acid distance."
+                                  },
+                                  "NT insertion on branch": {
+                                    "value": "AGCA after nucleotide 29759"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 3
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "C2662T",
+                                      "C4234T",
+                                      "G22320A"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "nt": "C2662T, C4234T, G22320A"
+                                  }
+                                }
+                              },
+                              {
+                                "name": "hCoV-19/USA/NY-MSK-1801/2021|EPI_ISL_12174942|2021-05-24",
+                                "node_attrs": {
+                                  "div": 24,
+                                  "Nextclade_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "sample_label": {
+                                    "value": "2021-05-24"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_12174942"
+                                  },
+                                  "Collection date": {
+                                    "value": "2021-05-24"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 0
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "T21983-",
+                                      "T21984-",
+                                      "G21985-",
+                                      "G21986-",
+                                      "G21987-",
+                                      "T21988-",
+                                      "G21989-",
+                                      "T21990-",
+                                      "T21991-",
+                                      "T21992-",
+                                      "A21993-",
+                                      "T21994-"
+                                    ],
+                                    "S": [
+                                      "L141-",
+                                      "G142-",
+                                      "V143-",
+                                      "Y144-"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "S: L141-, G142-, V143-, Y144-",
+                                    "nt": "T21983-, T21984-, G21985-, G21986-, G21987-, T21988-, G21989-, T21990-, T21991-, T21992-, A21993-, T21994-"
+                                  }
+                                }
+                              },
+                              {
+                                "name": "hCoV-19/USA/NY-MSK-1993/2021|EPI_ISL_12174612|2021-06-02",
+                                "node_attrs": {
+                                  "div": 24,
+                                  "Nextclade_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "sample_label": {
+                                    "value": "2021-06-02"
+                                  },
+                                  "Accession": {
+                                    "value": "EPI_ISL_12174612"
+                                  },
+                                  "Collection date": {
+                                    "value": "2021-06-02"
+                                  },
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 0
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {}
+                                }
+                              },
+                              {
+                                "name": "NODE_0000017",
+                                "node_attrs": {
+                                  "div": 24,
+                                  "descendant_pango": {
+                                    "value": "B.1.526"
+                                  },
+                                  "curated_lineage": {
+                                    "value": "B.1.526"
+                                  },
+                                  "Nucleotide substitutions on branch": {
+                                    "value": 0
+                                  }
+                                },
+                                "branch_attrs": {
+                                  "mutations": {
+                                    "nuc": [
+                                      "T21765-",
+                                      "A21766-",
+                                      "C21767-",
+                                      "A21768-",
+                                      "T21769-",
+                                      "G21770-"
+                                    ],
+                                    "S": [
+                                      "H69-",
+                                      "V70-"
+                                    ]
+                                  },
+                                  "labels": {
+                                    "aa": "S: H69-, V70-",
+                                    "nt": "T21765-, A21766-, C21767-, A21768-, T21769-, G21770-"
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "name": "hCoV-19/USA/NY-MSK-2174/2021|EPI_ISL_12174735|2021-06-07",
+                                    "node_attrs": {
+                                      "div": 25,
+                                      "Nextclade_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "sample_label": {
+                                        "value": "2021-06-07"
+                                      },
+                                      "Accession": {
+                                        "value": "EPI_ISL_12174735"
+                                      },
+                                      "Collection date": {
+                                        "value": "2021-06-07"
+                                      },
+                                      "descendant_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "B.1.526"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 1
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "A26699G"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "nt": "A26699G"
+                                      }
+                                    }
+                                  },
+                                  {
+                                    "name": "NODE_0000018",
+                                    "node_attrs": {
+                                      "div": 26,
+                                      "descendant_pango": {
+                                        "value": "B.1.526"
+                                      },
+                                      "curated_lineage": {
+                                        "value": "B.1.526"
+                                      },
+                                      "Nucleotide substitutions on branch": {
+                                        "value": 2
+                                      }
+                                    },
+                                    "branch_attrs": {
+                                      "mutations": {
+                                        "nuc": [
+                                          "G4232T",
+                                          "C23577T"
+                                        ],
+                                        "ORF1a": [
+                                          "D1323Y"
+                                        ],
+                                        "S": [
+                                          "A672V"
+                                        ]
+                                      },
+                                      "labels": {
+                                        "aa": "ORF1a: D1323Y; S: A672V",
+                                        "nt": "G4232T, C23577T"
+                                      }
+                                    },
+                                    "children": [
+                                      {
+                                        "name": "NODE_0000019",
+                                        "node_attrs": {
+                                          "div": 28,
+                                          "descendant_pango": {
+                                            "value": "B.1.526"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "B.1.526"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 2
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {
+                                            "nuc": [
+                                              "A294C",
+                                              "A12762G"
+                                            ],
+                                            "ORF1a": [
+                                              "E10A",
+                                              "D4166G"
+                                            ]
+                                          },
+                                          "labels": {
+                                            "aa": "ORF1a: E10A, D4166G",
+                                            "nt": "A294C, A12762G"
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "name": "hCoV-19/USA/NY-MSK-2644/2021|EPI_ISL_12173879|2021-07-19",
+                                            "node_attrs": {
+                                              "div": 28,
+                                              "Nextclade_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "sample_label": {
+                                                "value": "2021-07-19"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_12173879"
+                                              },
+                                              "Collection date": {
+                                                "value": "2021-07-19"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.526"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 0
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {}
+                                            }
+                                          },
+                                          {
+                                            "name": "hCoV-19/USA/NY-MSK-2726/2021|EPI_ISL_12158960|2021-07-22",
+                                            "node_attrs": {
+                                              "div": 30,
+                                              "Nextclade_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "sample_label": {
+                                                "value": "2021-07-22"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_12158960"
+                                              },
+                                              "Collection date": {
+                                                "value": "2021-07-22"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.526"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 2
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "A26030G",
+                                                  "T27532C"
+                                                ],
+                                                "ORF3a": [
+                                                  "Q213R"
+                                                ],
+                                                "ORF7a": [
+                                                  "Y47H"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "ORF3a: Q213R; ORF7a: Y47H",
+                                                "nt": "A26030G, T27532C"
+                                              }
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "name": "NODE_0000020",
+                                        "node_attrs": {
+                                          "div": 28,
+                                          "descendant_pango": {
+                                            "value": "B.1.526"
+                                          },
+                                          "curated_lineage": {
+                                            "value": "B.1.526"
+                                          },
+                                          "Nucleotide substitutions on branch": {
+                                            "value": 2
+                                          }
+                                        },
+                                        "branch_attrs": {
+                                          "mutations": {
+                                            "nuc": [
+                                              "C5259T",
+                                              "C10319T"
+                                            ],
+                                            "ORF1a": [
+                                              "T1665I",
+                                              "L3352F"
+                                            ]
+                                          },
+                                          "labels": {
+                                            "aa": "ORF1a: T1665I, L3352F",
+                                            "nt": "C5259T, C10319T"
+                                          }
+                                        },
+                                        "children": [
+                                          {
+                                            "name": "hCoV-19/USA/NY-MSK-2817/2021|EPI_ISL_12173486|2021-08-09",
+                                            "node_attrs": {
+                                              "div": 30,
+                                              "Nextclade_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "sample_label": {
+                                                "value": "2021-08-09"
+                                              },
+                                              "Accession": {
+                                                "value": "EPI_ISL_12173486"
+                                              },
+                                              "Collection date": {
+                                                "value": "2021-08-09"
+                                              },
+                                              "descendant_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.526"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 2
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "A294C",
+                                                  "T26012C"
+                                                ],
+                                                "ORF1a": [
+                                                  "E10A"
+                                                ],
+                                                "ORF3a": [
+                                                  "F207S"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "ORF1a: E10A; ORF3a: F207S",
+                                                "nt": "A294C, T26012C"
+                                              }
+                                            }
+                                          },
+                                          {
+                                            "name": "NODE_0000021",
+                                            "node_attrs": {
+                                              "div": 32,
+                                              "descendant_pango": {
+                                                "value": "B.1.526"
+                                              },
+                                              "curated_lineage": {
+                                                "value": "B.1.526"
+                                              },
+                                              "Nucleotide substitutions on branch": {
+                                                "value": 4
+                                              }
+                                            },
+                                            "branch_attrs": {
+                                              "mutations": {
+                                                "nuc": [
+                                                  "G521T",
+                                                  "G12767A",
+                                                  "C17634A",
+                                                  "C20259T"
+                                                ],
+                                                "ORF1a": [
+                                                  "V86F",
+                                                  "A4168T"
+                                                ],
+                                                "ORF1ab": [
+                                                  "D1389E"
+                                                ]
+                                              },
+                                              "labels": {
+                                                "aa": "ORF1a: V86F, A4168T; ORF1ab: D1389E",
+                                                "nt": "G521T, G12767A, C17634A, C20259T"
+                                              }
+                                            },
+                                            "children": [
+                                              {
+                                                "name": "hCoV-19/USA/NY-MSK-2895/2021|EPI_ISL_12172842|2021-08-23",
+                                                "node_attrs": {
+                                                  "div": 39,
+                                                  "Nextclade_pango": {
+                                                    "value": "B.1.526"
+                                                  },
+                                                  "sample_label": {
+                                                    "value": "2021-08-23"
+                                                  },
+                                                  "Accession": {
+                                                    "value": "EPI_ISL_12172842"
+                                                  },
+                                                  "Collection date": {
+                                                    "value": "2021-08-23"
+                                                  },
+                                                  "descendant_pango": {
+                                                    "value": "B.1.526"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "B.1.526"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 7
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {
+                                                    "nuc": [
+                                                      "C12789T",
+                                                      "G17100A",
+                                                      "T21575C",
+                                                      "T25773G",
+                                                      "T26012C",
+                                                      "A26748C",
+                                                      "T27532C"
+                                                    ],
+                                                    "M": [
+                                                      "I76L"
+                                                    ],
+                                                    "ORF1a": [
+                                                      "T4175I"
+                                                    ],
+                                                    "ORF3a": [
+                                                      "F207S"
+                                                    ],
+                                                    "ORF7a": [
+                                                      "Y47H"
+                                                    ],
+                                                    "S": [
+                                                      "F5L"
+                                                    ]
+                                                  },
+                                                  "labels": {
+                                                    "aa": "M: I76L; ORF1a: T4175I; ORF3a: F207S; ORF7a: Y47H; S: F5L",
+                                                    "nt": "C12789T, G17100A, T21575C, T25773G, T26012C, A26748C, T27532C"
+                                                  }
+                                                }
+                                              },
+                                              {
+                                                "name": "hCoV-19/USA/NY-MSK-3124/2021|EPI_ISL_12157166|2021-10-04",
+                                                "node_attrs": {
+                                                  "div": 37,
+                                                  "Nextclade_pango": {
+                                                    "value": "B.1.526"
+                                                  },
+                                                  "sample_label": {
+                                                    "value": "2021-10-04"
+                                                  },
+                                                  "Accession": {
+                                                    "value": "EPI_ISL_12157166"
+                                                  },
+                                                  "Collection date": {
+                                                    "value": "2021-10-04"
+                                                  },
+                                                  "descendant_pango": {
+                                                    "value": "B.1.526"
+                                                  },
+                                                  "curated_lineage": {
+                                                    "value": "B.1.526"
+                                                  },
+                                                  "Nucleotide substitutions on branch": {
+                                                    "value": 5
+                                                  }
+                                                },
+                                                "branch_attrs": {
+                                                  "mutations": {
+                                                    "nuc": [
+                                                      "C2232T",
+                                                      "G19493A",
+                                                      "A26021C",
+                                                      "A26699G",
+                                                      "G29402T"
+                                                    ],
+                                                    "N": [
+                                                      "D377Y"
+                                                    ],
+                                                    "ORF1a": [
+                                                      "A656V"
+                                                    ],
+                                                    "ORF1ab": [
+                                                      "R2009K"
+                                                    ],
+                                                    "ORF3a": [
+                                                      "D210A"
+                                                    ]
+                                                  },
+                                                  "labels": {
+                                                    "aa": "N: D377Y; ORF1a: A656V; ORF1ab: R2009K; ORF3a: D210A",
+                                                    "nt": "C2232T, G19493A, A26021C, A26699G, G29402T"
+                                                  }
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
